@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-26T23:37:19.664641123Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "hermes",
   "packages": [
     {
       "group": "org.vibevm.hermes",
-      "indexed_at": "2026-11-26T23:37:19.664641123Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "hermes",
       "versions": [
         {
           "content_hash": "sha256-tree/1:1cd30808a5bd80ee6f796b89cde6305398081f8aa4cb6e1d3398d0f0192d742e",
           "files_count": 4,
           "group": "org.vibevm.hermes",
-          "indexed_at": "2026-11-26T23:37:19.664641123Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "hermes",
           "registry": "vibespecs",
@@ -22,7 +22,8 @@
           "version": "0.23.4",
           "i18n": {
             "default": "en"
-          }
+          },
+          "resolved_commit": "52ca9d67b7f8134842cce057200b843e9aa97dde"
         }
       ],
       "latest_stable": "0.23.4"

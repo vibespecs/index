@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-11-23T06:44:04.195920385Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "vibevm-docs",
   "packages": [
     {
       "group": "org.vibevm.core",
-      "indexed_at": "2026-11-23T06:44:04.195920385Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "vibevm-docs",
       "versions": [
         {
           "content_hash": "sha256-tree/1:ef88d477a5baa66459dd7767c423a5b77189ec4d41ea0f8e80f496bfe15fb2f1",
           "files_count": 306,
           "group": "org.vibevm.core",
-          "indexed_at": "2026-11-23T06:44:04.195920385Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "doc",
           "name": "vibevm-docs",
@@ -46,14 +46,15 @@
             "lifecycle"
           ],
           "license": "UPL-1.0",
+          "resolved_commit": "feb1fc6267e96e7ece895e7122721a6f18ea8317",
           "title": "VibeVM Manual"
         },
         {
           "content_hash": "sha256-tree/1:0a79239a3b5c71ea643a806ba5fccc4cb5a3ff6a353456a5329cfe69d3b07d2b",
           "files_count": 306,
           "group": "org.vibevm.core",
-          "indexed_at": "2026-11-26T19:22:35.833629344Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "doc",
           "name": "vibevm-docs",
           "registry": "vibespecs",
@@ -87,6 +88,7 @@
             "lifecycle"
           ],
           "license": "UPL-1.0",
+          "resolved_commit": "548e90dec796e8e99a6eff4e331ebf9939f0f900",
           "title": "VibeVM Manual"
         }
       ],

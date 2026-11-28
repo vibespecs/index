@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "conflict-protocol",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "conflict-protocol",
       "versions": [
         {
           "content_hash": "sha256-tree/1:669fb4a23f0a822cff870f18e5e8f330f82e3c6315515b47c4a691700c7c21e3",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "conflict-protocol",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:e957b343755383c70ff2e01007e6798022d86436db35099676c213dc11cac634",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:30.954823698Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "conflict-protocol",
@@ -78,14 +78,15 @@
             "spec-driven",
             "uncertainty"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "74456212926d194d5c9cb1763b5825c2d956f1df"
         },
         {
           "content_hash": "sha256-tree/1:9f32ac965ff496c2704f42dfe5accb66a4c72b9bc8964d9bebe4e755f7d3786e",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:23:27.407095050Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "conflict-protocol",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "spec-driven",
             "uncertainty"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "72a01bb75b3b757a79634f61b6a2fd024a2816fc"
         }
       ],
       "latest_stable": "1.0.13"

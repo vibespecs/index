@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "comparative-research",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "comparative-research",
       "versions": [
         {
           "content_hash": "sha256-tree/1:88d66adcd51d8f749c2e96431ddf6b3ea80adb3f1271625bc3a3f09bb658a7a1",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "comparative-research",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:ed2eaf2d9e13cdf3aca3477196ae5cf498493af875e723a5e4c0af6d04a0b000",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:27.972415569Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "comparative-research",
@@ -78,14 +78,15 @@
             "roadmap",
             "evergreen"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "028a1f48d522046bd1a9da9a0f2affdb200dad5f"
         },
         {
           "content_hash": "sha256-tree/1:13eda5d85bbd862f7bc3886cb7a7a6f5fe93ecd27bd1fbb92949251fbc865fe1",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:23:21.173846317Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "comparative-research",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "roadmap",
             "evergreen"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "697899a17b38407f932ebf5cf7a77a5c0c784190"
         }
       ],
       "latest_stable": "1.0.13"

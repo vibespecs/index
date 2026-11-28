@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "git-attribution-policy",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "git-attribution-policy",
       "versions": [
         {
           "content_hash": "sha256-tree/1:6716cf448a935bcc00bbaf662b98d52517c89a4ca74e9e78b833f01c100596cb",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-attribution-policy",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:d1f9d325e7bce670f24bbbddd4e650bb2b3c17aadc5ac94e895b572384e85bd3",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:45.869278437Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-attribution-policy",
@@ -78,14 +78,15 @@
             "git",
             "compliance"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "aa9e6eb622e6cd5773ec21db642651930e283cb2"
         },
         {
           "content_hash": "sha256-tree/1:ba0315d78fe4d4032dfc1107dd2e20f70e8515c4e6842b9ab12f938ae8be8a61",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:23:58.489065691Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-attribution-policy",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "git",
             "compliance"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "c9d738e0e8ce900645053bf87fbf9fc679044b33"
         }
       ],
       "latest_stable": "1.0.13"

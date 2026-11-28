@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "source-mirrors",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "source-mirrors",
       "versions": [
         {
           "content_hash": "sha256-tree/1:5aa2bc90bb97123f16e9676db132f6865473b04085f7a24e9bc19651a691dc7e",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "source-mirrors",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:96391021d2e0f7e8d349b7c5a5fd6e5a137be1d1f556e5776e0740f2f56d6534",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:24.541388600Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "source-mirrors",
@@ -78,14 +78,15 @@
             "fan-out",
             "single-writer"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "518ba97476569a70eb562af6d6dbf303f76e2eb4"
         },
         {
           "content_hash": "sha256-tree/1:e85f55384d0c6bd1dfb849293c80e4a049c9a27186575b4167a5e1a95fd4582a",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:25:25.879970549Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "source-mirrors",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "fan-out",
             "single-writer"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "353f69ba1bd1fc55cc7201b0070adf241a32b957"
         }
       ],
       "latest_stable": "1.0.13"

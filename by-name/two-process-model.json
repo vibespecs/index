@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "two-process-model",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "two-process-model",
       "versions": [
         {
           "content_hash": "sha256-tree/1:2d12ef2e83579b2b6b8ee7bdb6d01f6d70d187641e8a5e8fb4c5d08369ac4d3d",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "two-process-model",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:f8d52d031820573aa999a89c4285041fe79f35a9e3af64d5a39aceda9a9006d3",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:36.687201513Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "two-process-model",
@@ -78,14 +78,15 @@
             "foundations",
             "ipc"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "695743daa20c457279eef847212b886ed96bcc0b"
         },
         {
           "content_hash": "sha256-tree/1:0de91d53a9c35656495dac4ca15088f3f87dda65cd04d7ad25d2452959cf8f3d",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:25:50.414200091Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "two-process-model",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "foundations",
             "ipc"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "c3428af81c3b845a9fbd9193da473b971e01249e"
         }
       ],
       "latest_stable": "1.0.13"

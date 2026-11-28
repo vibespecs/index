@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "node",
   "packages": [
     {
       "group": "org.vibevm.node",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "node",
       "versions": [
         {
           "content_hash": "sha256-tree/1:dd465ca4b42e82e110dc14f0a9a7ecd3c6dc0a49942cf371ac2db503e22a3f4b",
           "files_count": 10,
           "group": "org.vibevm.node",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "node",
           "registry": "vibespecs",
@@ -40,15 +40,15 @@
             "application"
           ],
           "license": "UPL-1.0",
-          "resolved_commit": "1a52f3d4035c914f11579e797fc57594ae65a178",
+          "resolved_commit": "b7121adf4bb817024734f649c6ec170b635bcd06",
           "template": true
         },
         {
           "content_hash": "sha256-tree/1:fcb8b3cf1e2d0540b38f491e272ee108349f851bbb41d0acc27e2f747b60c5fa",
           "files_count": 14,
           "group": "org.vibevm.node",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "node",
           "registry": "vibespecs",
@@ -76,15 +76,15 @@
             "application"
           ],
           "license": "UPL-1.0",
-          "resolved_commit": "b3aa692dc04a64b84d83fac7d6f2ca40c8534422",
+          "resolved_commit": "ca8d543d60a4e364ee4626391bce89c25954e202",
           "template": true
         },
         {
           "content_hash": "sha256-tree/1:5d229fd3e0c60b0652c8de68e9f2efbaa0e3b961289ded762f664e1c84dcd406",
-          "files_count": 151,
+          "files_count": 15,
           "group": "org.vibevm.node",
-          "indexed_at": "2026-11-11T18:39:58.018019636Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "node",
           "registry": "vibespecs",
@@ -112,14 +112,15 @@
             "application"
           ],
           "license": "UPL-1.0",
+          "resolved_commit": "58432b172545136d1ad7b7b97f90207f373bc47d",
           "template": true
         },
         {
           "content_hash": "sha256-tree/1:e5a24d623aa67bd3b2f20f0d8e6c14b55cf55baca24b1b8c64783d1f6a986b5c",
           "files_count": 14,
           "group": "org.vibevm.node",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "node",
           "registry": "vibespecs",
@@ -147,14 +148,14 @@
             "application"
           ],
           "license": "UPL-1.0",
-          "resolved_commit": "7c5098e1e0584aaa53db89e58087488005adf5cf"
+          "resolved_commit": "e8f04d27ebf29f72388d722c659f796cbcebc63b"
         },
         {
           "content_hash": "sha256-tree/1:7cd6f6b6f5d79a176ae4e49be2d042401953ee4a589ca608d476bf24c97a2fa3",
           "files_count": 14,
           "group": "org.vibevm.node",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "node",
           "registry": "vibespecs",
@@ -182,14 +183,14 @@
             "application"
           ],
           "license": "UPL-1.0",
-          "resolved_commit": "f6634a02b6cabd720d35f3ea839fc896202c590a"
+          "resolved_commit": "c239ec99729679cfd76cf7a09f1a191e58a79618"
         },
         {
           "content_hash": "sha256-tree/1:a071f4013009ea6c8b47cc89bc59158a95f659813275dd0765983345bcc8f148",
           "files_count": 14,
           "group": "org.vibevm.node",
-          "indexed_at": "2026-11-26T23:55:28.870489134Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "node",
           "registry": "vibespecs",
@@ -216,14 +217,15 @@
             "npm",
             "application"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "dca0fb4e28f28c6b5646fd5d0277095b3c3ca0d3"
         },
         {
           "content_hash": "sha256-tree/1:76212746ce23c30ad64b1f9f158be0cf615d7efe557ad4400e341c8328774e40",
           "files_count": 14,
           "group": "org.vibevm.node",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "node",
           "registry": "vibespecs",
@@ -251,14 +253,14 @@
             "application"
           ],
           "license": "UPL-1.0",
-          "resolved_commit": "a3deb49564d757cdd914894e305a7462449d4157"
+          "resolved_commit": "332771784bbb7393f4967e856cce3be2d523685e"
         },
         {
           "content_hash": "sha256-tree/1:b5bdd5e49f0a04eafc57b21b63798e172246f7b2bc0442b3d6b80985d53d17da",
           "files_count": 14,
           "group": "org.vibevm.node",
-          "indexed_at": "2026-11-26T23:55:41.429823440Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "node",
           "registry": "vibespecs",
@@ -285,14 +287,15 @@
             "npm",
             "application"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "31e84a4c77daffcb1a92f190f92717b96045862c"
         },
         {
           "content_hash": "sha256-tree/1:a0f569152786688b149fddef5355ec05aa583a056fe2caa428d3f883c6db4999",
           "files_count": 14,
           "group": "org.vibevm.node",
-          "indexed_at": "2026-11-26T23:55:53.426409143Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "node",
           "registry": "vibespecs",
@@ -319,7 +322,8 @@
             "npm",
             "application"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "03612e4e5df532af0689016e26ddfccff3dbbc1b"
         }
       ],
       "latest_stable": "26.13.1"

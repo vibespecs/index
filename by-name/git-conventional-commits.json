@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "git-conventional-commits",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "git-conventional-commits",
       "versions": [
         {
           "content_hash": "sha256-tree/1:04a03d3bd572cd3c865868c0a096f5f61606197924b886aa369bdaf56af243f8",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-conventional-commits",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:a5ad7046a1f75dfa3b30b03a3905f7f87a14c7872047b095cabe22fa65563da0",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:48.820585099Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-conventional-commits",
@@ -78,14 +78,15 @@
             "message-format",
             "discipline"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "c217e8627eebbccd910da046c7fd514ee2e8f93b"
         },
         {
           "content_hash": "sha256-tree/1:5aeb11831f77b74f671257c1453a785fe8339706036b5a9cd6dd97a1a23717a7",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:24:10.838943750Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-conventional-commits",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "message-format",
             "discipline"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "f73840391e35cca87642e23ab1a3a9398f18d820"
         }
       ],
       "latest_stable": "1.0.13"

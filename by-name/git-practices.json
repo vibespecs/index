@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "git-practices",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "git-practices",
       "versions": [
         {
           "content_hash": "sha256-tree/1:fb2c5b33312b1e5f5ae0fbd2b470b3a9270f81d1ee89ec358c3b6c8a8e993830",
           "files_count": 3,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-practices",
           "registry": "vibespecs",
@@ -52,7 +52,7 @@
           "content_hash": "sha256-tree/1:cef0093db8885fb1c6e2153c424577d9fc4045a5e3c139ceae64e69138a292f9",
           "files_count": 3,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:51.717231118Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-practices",
@@ -86,14 +86,15 @@
               "flow:org.vibevm.world/git-autonomy@=1.0.12",
               "flow:org.vibevm.world/git-conventional-commits@=1.0.12"
             ]
-          }
+          },
+          "resolved_commit": "43f2ad1cef9de3a73436e310d822a20453b0eff3"
         },
         {
           "content_hash": "sha256-tree/1:0e3858c4400a605a94d9ac7a71e44f6311762050073cdc1f8bbc0c9552dde5cd",
           "files_count": 3,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:24:16.978200829Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-practices",
           "registry": "vibespecs",
@@ -126,7 +127,8 @@
               "flow:org.vibevm.world/git-autonomy@=1.0.13",
               "flow:org.vibevm.world/git-conventional-commits@=1.0.13"
             ]
-          }
+          },
+          "resolved_commit": "0ff2015613ee9d68422e4315109c420b5b85fd7e"
         }
       ],
       "latest_stable": "1.0.13"

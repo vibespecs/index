@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "decision-records",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "decision-records",
       "versions": [
         {
           "content_hash": "sha256-tree/1:73a4013beb9920113723cb2fb7eed2737c91c39ba9d3015f6816283416c6a6fc",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "decision-records",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:c13fbbbe988a6b89fdb83217d8739cefb2767b7e96f0f6b04bcaa515df52be86",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:33.946180896Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "decision-records",
@@ -78,14 +78,15 @@
             "spec-driven",
             "memory"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "b4139377e6d1c45092fb8948af76de3b40b9f05e"
         },
         {
           "content_hash": "sha256-tree/1:5f3cc75f881eb2b7ab10165891eca68e3b9d0d722f9c92ed8a6e21b7160eba6c",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:23:33.700779490Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "decision-records",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "spec-driven",
             "memory"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "23e560839da33552e14c408918bdc84e4877d8d0"
         }
       ],
       "latest_stable": "1.0.13"

@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "qwen-code",
   "packages": [
     {
       "group": "org.vibevm.qwen",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "qwen-code",
       "versions": [
         {
           "content_hash": "sha256-tree/1:4720984bd5d5096cad32482130d78bba468937eb7caa6f30b51c3d8788838833",
           "files_count": 10,
           "group": "org.vibevm.qwen",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "qwen-code",
           "registry": "vibespecs",
@@ -47,8 +47,8 @@
           "content_hash": "sha256-tree/1:bdcc943ec2bc7f7c6e63d5cb1abc6d01f28326e66f3215ed1f4b35a8950b4b8d",
           "files_count": 10,
           "group": "org.vibevm.qwen",
-          "indexed_at": "2026-11-26T23:13:00.264780389Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "qwen-code",
           "registry": "vibespecs",
@@ -76,14 +76,15 @@
             "application"
           ],
           "license": "Apache-2.0",
+          "resolved_commit": "cbad924478099682a0fcf9809c1b35f6ac59107f",
           "template": true
         },
         {
           "content_hash": "sha256-tree/1:975cf5ffa5461de00453bf9cbb420fff1350c7b626b20d403d7dc04136b51f35",
           "files_count": 10,
           "group": "org.vibevm.qwen",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "qwen-code",
           "registry": "vibespecs",
@@ -117,8 +118,8 @@
           "content_hash": "sha256-tree/1:8cf9fdbaa123e2b42bfe421887d4d43e45760a32f8a8dc3fcd73375d67ea113e",
           "files_count": 10,
           "group": "org.vibevm.qwen",
-          "indexed_at": "2026-11-26T23:13:13.072980843Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "qwen-code",
           "registry": "vibespecs",
@@ -145,10 +146,46 @@
             "cli",
             "application"
           ],
-          "license": "Apache-2.0"
+          "license": "Apache-2.0",
+          "resolved_commit": "3406d83391688a24723ae4d026b0e368347d0392"
+        },
+        {
+          "content_hash": "sha256-tree/1:5172c326f4e8ef0e17415a0853bfe955fa70fe0392a767d95c899b85c72f9ec2",
+          "files_count": 11,
+          "group": "org.vibevm.qwen",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
+          "kind": "app",
+          "name": "qwen-code",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v0.28.8",
+          "source_url": "https://github.com/vibespecs/org.vibevm.qwen.qwen-code.git",
+          "version": "0.28.8",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "1.0.12"
+          },
+          "description": "Qwen Code 0.28.7, the official standalone upstream build with its own bundled Node.js, as a portable Vibe application putting qwen on PATH",
+          "homepage": "https://github.com/QwenLM/qwen-code",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "qwen",
+            "qwen-code",
+            "agent",
+            "coding-agent",
+            "cli",
+            "application"
+          ],
+          "license": "Apache-2.0",
+          "resolved_commit": "329537e570271a50a049ba4e2c8af7c85eb2a7e7"
         }
       ],
-      "latest_stable": "0.28.7"
+      "latest_stable": "0.28.8"
     }
   ],
   "alias": {

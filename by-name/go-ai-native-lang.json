@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "go-ai-native-lang",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "go-ai-native-lang",
       "versions": [
         {
           "content_hash": "sha256-tree/1:98a5c2292cd684c44d998e609a3024bf6c3970a7d3d0c7fc43eb29ec5fb058ce",
           "files_count": 161,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "lang",
           "name": "go-ai-native-lang",
           "registry": "vibespecs",
@@ -53,7 +53,7 @@
           "content_hash": "sha256-tree/1:c447d4019e0557343a463917382dc2e7a44e85f7e3307101b81cdd4dce42bc25",
           "files_count": 164,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-23T06:43:30.799156309Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "lang",
           "name": "go-ai-native-lang",
@@ -88,14 +88,15 @@
             "packages": [
               "flow:org.vibevm.ai-native/core-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "ed1ef360b59b5aac0f8add6da85f3af94edaabcf"
         },
         {
           "content_hash": "sha256-tree/1:3cee24dbd69a609fbd4105844dd9a8f371d096c414ca5b5130508a2a4a2a1b4a",
           "files_count": 164,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-26T19:21:23.855501790Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "lang",
           "name": "go-ai-native-lang",
           "registry": "vibespecs",
@@ -129,7 +130,8 @@
             "packages": [
               "flow:org.vibevm.ai-native/core-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "09d2f255123e22e56d232ee526d6edd7a84758d8"
         }
       ],
       "latest_stable": "1.0.13"

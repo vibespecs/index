@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "dev-runtime-docs",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "dev-runtime-docs",
       "versions": [
         {
           "content_hash": "sha256-tree/1:c006b2a93b717fb71459dde404b08ce33d092e9514f4e27a2f350f21d78dad9d",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "dev-runtime-docs",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:2cc36bf0f3e862f13109e55637e5955ccb18c86e85c23383b965166c8d3e9a32",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:36.845579096Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "dev-runtime-docs",
@@ -78,14 +78,15 @@
             "onboarding",
             "discipline"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "4bec68c93f0956b3c78820826c453a21fdc09e7f"
         },
         {
           "content_hash": "sha256-tree/1:46af2830278bed1e819ad605b461c05e28eb1b347112fcc2e271d955b19c12d5",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:23:39.931841937Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "dev-runtime-docs",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "onboarding",
             "discipline"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "fd794a3c78467c3fd4e8ae0dab1fa69f825c9398"
         }
       ],
       "latest_stable": "1.0.13"

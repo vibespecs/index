@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "vim",
   "packages": [
     {
       "group": "org.vibevm.apps",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "vim",
       "versions": [
         {
           "content_hash": "sha256-tree/1:817c6c59f32118ec082389d3dc6cfc59e55358afdf0edd00a83998b59a2332e7",
           "files_count": 12,
           "group": "org.vibevm.apps",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "vim",
           "registry": "vibespecs",
@@ -36,7 +36,7 @@
             "application"
           ],
           "license": "UPL-1.0",
-          "resolved_commit": "a1c619578aa5d4d96a08ecccd9d51f4c832f4a94"
+          "resolved_commit": "c9800b770bfb99d8838b384a4c7946f71bfe94d0"
         }
       ],
       "latest_stable": "1.1.2"

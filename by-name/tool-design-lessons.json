@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "tool-design-lessons",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "tool-design-lessons",
       "versions": [
         {
           "content_hash": "sha256-tree/1:e77db029e4ab66a5de85b74d13acc477ed6c268ab7ac94cdc7cc030f06622410",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "tool-design-lessons",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:365c1bf87ce7188ac04f7a3e771e31905934135a35f1bcc57d8bd058e1e67b99",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:33.736900053Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "tool-design-lessons",
@@ -78,14 +78,15 @@
             "packaging",
             "lessons"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "713e9dc25464e1e3200f51940da5d59bcf9e47e4"
         },
         {
           "content_hash": "sha256-tree/1:167011c6d8b1044dfd45b2105814c6c9eaf5d5e28ef4c497dd1693ef14ef0e5a",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:25:44.308300566Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "tool-design-lessons",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "packaging",
             "lessons"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "f73b9471a341b7eb4713584c9a7558f6fd89d54e"
         }
       ],
       "latest_stable": "1.0.13"

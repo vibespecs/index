@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "redbook",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "redbook",
       "versions": [
         {
           "content_hash": "sha256-tree/1:6f3f35cc5fa58404f397a65dc65c690dd3c2ccfe516b476beddc74616d24e7b1",
           "files_count": 10,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "redbook",
           "registry": "vibespecs",
@@ -73,7 +73,7 @@
           "content_hash": "sha256-tree/1:2321a03a3da6b4d39eccf2784ea76b32cb442c67e5591d65eaedba2e0cff8cd1",
           "files_count": 10,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:18.538598797Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "redbook",
@@ -128,14 +128,15 @@
               "flow:org.vibevm.world/two-process-model@=1.0.12",
               "flow:org.vibevm.world/wal-specspaces@=1.0.12"
             ]
-          }
+          },
+          "resolved_commit": "0aba617a1a25ad3e0658ce131b1523138f24a2fe"
         },
         {
           "content_hash": "sha256-tree/1:8404246941256b865923fbf62237c7a66775603e071401f2c6ae8fcf8497863e",
           "files_count": 10,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:25:13.550151416Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "redbook",
           "registry": "vibespecs",
@@ -189,7 +190,8 @@
               "flow:org.vibevm.world/two-process-model@=1.0.13",
               "flow:org.vibevm.world/wal-specspaces@=1.0.13"
             ]
-          }
+          },
+          "resolved_commit": "f8ee0b2e5e1555e50c4907743e916ff7dda4b824"
         }
       ],
       "latest_stable": "1.0.13"

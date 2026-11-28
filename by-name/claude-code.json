@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-26T23:03:24.468746860Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "claude-code",
   "packages": [
     {
       "group": "org.vibevm.claude",
-      "indexed_at": "2026-11-26T23:03:24.468746860Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "claude-code",
       "versions": [
         {
           "content_hash": "sha256-tree/1:f39631b23b51d9507a45adf8dfc1fab1c081f0ebacedb46a2bde4a4c5e6ae4b2",
           "files_count": 2,
           "group": "org.vibevm.claude",
-          "indexed_at": "2026-11-26T23:03:24.468746860Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "claude-code",
           "registry": "vibespecs",
@@ -23,14 +23,15 @@
           "i18n": {
             "default": "en"
           },
+          "resolved_commit": "9a101ad2e842347c7073f145b7cc8fbc194188af",
           "template": true
         },
         {
           "content_hash": "sha256-tree/1:4cbf08ca7c3556338a07f1b675f68006423ab7e4158ad08de86bc6e0f02d2d4e",
           "files_count": 2,
           "group": "org.vibevm.claude",
-          "indexed_at": "2026-11-26T23:36:04.054553645Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "claude-code",
           "registry": "vibespecs",
@@ -41,14 +42,15 @@
           "i18n": {
             "default": "en"
           },
+          "resolved_commit": "b7acfe4c13514fbb6abf63664f254e1ee425c7d7",
           "template": true
         },
         {
           "content_hash": "sha256-tree/1:4b97da4429aa554612b484dc73223f65de02c02f5645e82a5182770eee9d94a7",
           "files_count": 2,
           "group": "org.vibevm.claude",
-          "indexed_at": "2026-11-26T23:03:36.532425332Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "claude-code",
           "registry": "vibespecs",
@@ -58,14 +60,15 @@
           "version": "2.1.329",
           "i18n": {
             "default": "en"
-          }
+          },
+          "resolved_commit": "660bf10f5e3da5ee00cbbd2393e3cc6f0115513a"
         },
         {
           "content_hash": "sha256-tree/1:ca45db23c25f07bdee73c2d920154a4e7ca67da3b908dc6881df38726d99a492",
           "files_count": 2,
           "group": "org.vibevm.claude",
-          "indexed_at": "2026-11-26T23:36:16.080480120Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "claude-code",
           "registry": "vibespecs",
@@ -75,7 +78,8 @@
           "version": "2.1.332",
           "i18n": {
             "default": "en"
-          }
+          },
+          "resolved_commit": "52e3f8305573d90cba879cccade74d99880b6be1"
         }
       ],
       "latest_stable": "2.1.332"

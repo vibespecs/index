@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "rust-ai-native",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "rust-ai-native",
       "versions": [
         {
           "content_hash": "sha256-tree/1:e3a7b08775a375909f14ab1ecf02f5fc7e2f98f21b36b15dcd1d79a42d239b0b",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "stack",
           "name": "rust-ai-native",
           "registry": "vibespecs",
@@ -50,7 +50,7 @@
           "content_hash": "sha256-tree/1:a3b14e460dd0691b3dfc62da8a7bb959744c67ba1769929b70559cbbb4d156d4",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-23T06:43:48.768770731Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "stack",
           "name": "rust-ai-native",
@@ -82,14 +82,15 @@
               "lang:org.vibevm.ai-native/rust-ai-native-lang@=1.0.12",
               "mcp:org.vibevm.ai-native/rust-ai-native-mcp@=1.0.12"
             ]
-          }
+          },
+          "resolved_commit": "4b20397e965c0e16aecb5256d8f4c9ea81f96927"
         },
         {
           "content_hash": "sha256-tree/1:93a4d22c6fe2ff80ca2ac6374bd577f2307c009db12e698eb8f6d1d62916ca81",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-26T19:22:03.611401957Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "stack",
           "name": "rust-ai-native",
           "registry": "vibespecs",
@@ -120,7 +121,8 @@
               "lang:org.vibevm.ai-native/rust-ai-native-lang@=1.0.13",
               "mcp:org.vibevm.ai-native/rust-ai-native-mcp@=1.0.13"
             ]
-          }
+          },
+          "resolved_commit": "6de6c18e1c5cdfb8a247d0af0290b36b2db2e8b8"
         }
       ],
       "latest_stable": "1.0.13"

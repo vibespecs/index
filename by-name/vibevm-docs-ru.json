@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-11-23T06:44:00.858993680Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "vibevm-docs-ru",
   "packages": [
     {
       "group": "org.vibevm.core",
-      "indexed_at": "2026-11-23T06:44:00.858993680Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "vibevm-docs-ru",
       "versions": [
         {
           "content_hash": "sha256-tree/1:5608568a601c8fbe508e3cb8df91d586860a9cc9c970ce4431f77b1bb01aaf58",
           "files_count": 58,
           "group": "org.vibevm.core",
-          "indexed_at": "2026-11-23T06:44:00.858993680Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "doc",
           "name": "vibevm-docs-ru",
@@ -46,6 +46,7 @@
             "жизненный цикл"
           ],
           "license": "UPL-1.0",
+          "resolved_commit": "f52f7ecec91ad5d97fff8c0f74437829dc56f92a",
           "title": "Руководство VibeVM",
           "translates": {
             "package": "org.vibevm.core/vibevm-docs",
@@ -56,8 +57,8 @@
           "content_hash": "sha256-tree/1:f206c40210825cedbc5a05ee6c91695961424e014e9f29d85b070dae7dbff01d",
           "files_count": 58,
           "group": "org.vibevm.core",
-          "indexed_at": "2026-11-26T19:22:29.153327955Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "doc",
           "name": "vibevm-docs-ru",
           "registry": "vibespecs",
@@ -91,6 +92,7 @@
             "жизненный цикл"
           ],
           "license": "UPL-1.0",
+          "resolved_commit": "df2b91cc3af61227a58d91b89186f9b55731889a",
           "title": "Руководство VibeVM",
           "translates": {
             "package": "org.vibevm.core/vibevm-docs",

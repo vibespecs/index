@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "omnichannel",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "omnichannel",
       "versions": [
         {
           "content_hash": "sha256-tree/1:a6554fa5f09619a13c04be29e81f4d610a123f454dc4f01479f49c8b0a2b83f4",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "omnichannel",
           "registry": "vibespecs",
@@ -49,7 +49,7 @@
           "content_hash": "sha256-tree/1:4f77ebb7c71b064ea88598ec20800cba33a019e726a5b14f5cf736efd9cc2a4e",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:09.560128823Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "omnichannel",
@@ -80,14 +80,15 @@
             "surfaces",
             "discipline"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "e85665a133b461fc65e6232f20aff351b7b69eab"
         },
         {
           "content_hash": "sha256-tree/1:53745609f2ee7545a7b0c5912290c4a0ff224317feb71a055b54114d6dacec67",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:24:54.846750655Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "omnichannel",
           "registry": "vibespecs",
@@ -117,7 +118,8 @@
             "surfaces",
             "discipline"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "5769de928fc18fd513343d713b5713d84afccad5"
         }
       ],
       "latest_stable": "1.0.13"

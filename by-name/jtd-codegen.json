@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "jtd-codegen",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "jtd-codegen",
       "versions": [
         {
           "content_hash": "sha256-tree/1:01cd9761bfbdd58aa5ba2008e438d191ada22ae4455bc6a60dba5230707d9c27",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "tool",
           "name": "jtd-codegen",
           "registry": "vibespecs",
@@ -44,7 +44,7 @@
           "content_hash": "sha256-tree/1:48ab5e26fb0953d53a22f0fd5973870a432d668162c42886e7377d50b9ae6624",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-23T06:43:39.759276355Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "tool",
           "name": "jtd-codegen",
@@ -70,14 +70,15 @@
             "toolchain",
             "vendoring"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "b6b1aecf9dd097874b5d9ea199e34e986ca3c34a"
         },
         {
           "content_hash": "sha256-tree/1:faf8152e4f2b83f21d0199b5f6b787337f86a33c6beca27aadcdbff431791812",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-26T19:21:43.372569556Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "tool",
           "name": "jtd-codegen",
           "registry": "vibespecs",
@@ -102,7 +103,8 @@
             "toolchain",
             "vendoring"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "49b91ebae4a5fd0a25514bcbf39b1c107a2205c1"
         }
       ],
       "latest_stable": "1.0.13"

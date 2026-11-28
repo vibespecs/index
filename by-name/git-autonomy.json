@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "git-autonomy",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "git-autonomy",
       "versions": [
         {
           "content_hash": "sha256-tree/1:a4257fd33b740d36f02805ab9cc997c3c447bfbc29abf0915f38fd34bbb9f3b3",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-autonomy",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:64f323e99c4067c3fbaed9ac6dbc3dd776e20407405035d8a90cffa50236eb6c",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:43:19.134270690Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-autonomy",
@@ -78,14 +78,15 @@
             "commits",
             "safety"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "1cfaf507a11e7705148ebed222d99fd1e12e2dc5"
         },
         {
           "content_hash": "sha256-tree/1:b8f0dc4ce15e0d00dc249d53f491d7e0ac28664c4e21e78adc20c9a0046212bc",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:24:04.711357364Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-autonomy",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "commits",
             "safety"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "8338aba1623826e4556c50d0492163f382d92472"
         }
       ],
       "latest_stable": "1.0.13"

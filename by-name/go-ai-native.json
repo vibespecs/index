@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "go-ai-native",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "go-ai-native",
       "versions": [
         {
           "content_hash": "sha256-tree/1:ca276e00a018a30c98c2f5d3bd5d472bbad5f4cee77d46c8d0b0f8f77fe0e35a",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "stack",
           "name": "go-ai-native",
           "registry": "vibespecs",
@@ -51,7 +51,7 @@
           "content_hash": "sha256-tree/1:19fbf1bcbb13f94761e3eea4f81f5a3eebd88e29bec781a8dd9146786230928c",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-23T06:43:36.916432923Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "stack",
           "name": "go-ai-native",
@@ -84,14 +84,15 @@
               "lang:org.vibevm.ai-native/go-ai-native-lang@=1.0.12",
               "mcp:org.vibevm.ai-native/go-ai-native-mcp@=1.0.12"
             ]
-          }
+          },
+          "resolved_commit": "d87a51bd1afa6c16d184b7ae4790851dfa6571fb"
         },
         {
           "content_hash": "sha256-tree/1:c78432e57400d6748f7c0a336188505cec28bb1400db224e8e7ba561227902c2",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-26T19:21:37.118242487Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "stack",
           "name": "go-ai-native",
           "registry": "vibespecs",
@@ -123,7 +124,8 @@
               "lang:org.vibevm.ai-native/go-ai-native-lang@=1.0.13",
               "mcp:org.vibevm.ai-native/go-ai-native-mcp@=1.0.13"
             ]
-          }
+          },
+          "resolved_commit": "4055ef237427a340f33c40110cdf4ae7fd3acf92"
         }
       ],
       "latest_stable": "1.0.13"

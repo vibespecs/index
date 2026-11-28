@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "delegation-first",
   "packages": [
     {
       "group": "org.vibevm.fractality",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "delegation-first",
       "versions": [
         {
           "content_hash": "sha256-tree/1:60b465e95a1e43bfb00ca4b0babb0cb5277c536d100df5eb3dc7fd2bfdcefbb1",
           "files_count": 5,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "delegation-first",
           "registry": "vibespecs",
@@ -55,7 +55,7 @@
           "content_hash": "sha256-tree/1:55abfaf308a514d0d899e0d0cca7b38165fac69a5dc673f5397233f111b59b2f",
           "files_count": 5,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-11-23T06:44:11.051204596Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "delegation-first",
@@ -92,14 +92,15 @@
               "flow:org.vibevm.world/redbook@^1.0.0",
               "stack:org.vibevm.ai-native/rust-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "0bd151d9cac8190767733c20f12cb102caf4c9d5"
         },
         {
           "content_hash": "sha256-tree/1:42e65df33222a8a621da03ea1ac1f39548716991699c295dd6e05a8388ab0849",
           "files_count": 5,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-11-26T19:22:49.138191592Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "delegation-first",
           "registry": "vibespecs",
@@ -135,7 +136,8 @@
               "flow:org.vibevm.world/redbook@^1.0.0",
               "stack:org.vibevm.ai-native/rust-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "b55f108b7d3ea3f8525b752051427607648f6d3e"
         }
       ],
       "latest_stable": "1.0.13"

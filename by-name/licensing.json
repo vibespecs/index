@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "licensing",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "licensing",
       "versions": [
         {
           "content_hash": "sha256-tree/1:2c7db23ae8b7a9a3ef1f7d2a7b54425113f43c4ab14f1e83f3458ffb00a33288",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "licensing",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:dd25c2902a48fc51e7d506f0e1507daf92ec240f5677449b1a9400e6996cf792",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:57.535552490Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "licensing",
@@ -78,14 +78,15 @@
             "dependencies",
             "compliance"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "29144cba03125b187b4bdec276d1299476a042df"
         },
         {
           "content_hash": "sha256-tree/1:be0a26f77b76c8db8df3fe2e7e60757efb68e3766f4dbd145a025e69003d6000",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:24:29.462948016Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "licensing",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "dependencies",
             "compliance"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "e4210c22b58765d0c6f95762b4c4184592e50403"
         }
       ],
       "latest_stable": "1.0.13"

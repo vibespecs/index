@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "health-audit",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "health-audit",
       "versions": [
         {
           "content_hash": "sha256-tree/1:db3a36d635ec1dcb08878bb1c0dccb3287b6146882e92a543c4c3397318433e6",
           "files_count": 9,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "health-audit",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:636e33a9574c995bb4aa0182869c6828b0839ff5914ec3757fb487030ad516a0",
           "files_count": 9,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:54.631672782Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "health-audit",
@@ -78,14 +78,15 @@
             "drift",
             "maintenance"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "e66b1f8b9cef5c257c2378e8f481d860f7329065"
         },
         {
           "content_hash": "sha256-tree/1:9cb37fe171c05e6dc2b4d2e4560a812f3a90f684629263b91b9a18d12d816ad2",
           "files_count": 9,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:24:23.084292245Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "health-audit",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "drift",
             "maintenance"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "443bade04f4d1ba0e414a2fdabe497742c284a82"
         }
       ],
       "latest_stable": "1.0.13"

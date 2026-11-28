@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "discovery-prompt",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "discovery-prompt",
       "versions": [
         {
           "content_hash": "sha256-tree/1:b3e5b36ead7c6192e4e63d6bf1169fee722562852ea4b0a8ab66053db45c9157",
           "files_count": 6,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "discovery-prompt",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:326212d2bf48494e5226b926a571cd2a18e2788311acf6e996015a5b3bb4a22a",
           "files_count": 6,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:39.856322634Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "discovery-prompt",
@@ -78,14 +78,15 @@
             "uncertainty",
             "collaboration"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "07d67a486c8926ca0dfc7cbf150432925eaffecc"
         },
         {
           "content_hash": "sha256-tree/1:c48bc56789a56a6b1897c318a30562c4e4d05cf19bcb988db5ab6f710ccc5a11",
           "files_count": 6,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:23:46.056509057Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "discovery-prompt",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "uncertainty",
             "collaboration"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "4e52da0d37144790195bc189c6869643fcbf89a6"
         }
       ],
       "latest_stable": "1.0.13"

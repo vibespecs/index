@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "delegation-rules",
   "packages": [
     {
       "group": "org.vibevm.fractality",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "delegation-rules",
       "versions": [
         {
           "content_hash": "sha256-tree/1:417036220e3890d6fa56568b8e5c3eede53182e2ebada02b34653f29ccdebfbc",
           "files_count": 629,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "delegation-rules",
           "registry": "vibespecs",
@@ -52,9 +52,9 @@
         },
         {
           "content_hash": "sha256-tree/1:ef02de21196782060ae98364dbc97f3e024d25770ee6abdc98e5a4883f490211",
-          "files_count": 2410,
+          "files_count": 644,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-11-23T06:44:14.621023132Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "delegation-rules",
@@ -90,14 +90,15 @@
               "flow:org.vibevm.world/redbook@^1.0.0",
               "stack:org.vibevm.ai-native/rust-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "33b24ad7b0ebffb3da8392f7a396d48f380e03f7"
         },
         {
           "content_hash": "sha256-tree/1:ab2ea5c87d170448f41bc90ff4dec07d7cce8d840715d8e34c36167a07638794",
           "files_count": 15,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-11-26T19:22:55.699633436Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "delegation-rules",
           "registry": "vibespecs",
@@ -132,7 +133,8 @@
               "flow:org.vibevm.world/redbook@^1.0.0",
               "stack:org.vibevm.ai-native/rust-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "19dc92aba042ca6a41a64d3f39a106fc0daf1123"
         }
       ],
       "latest_stable": "1.0.13"

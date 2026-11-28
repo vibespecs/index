@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "fractality",
   "packages": [
     {
       "group": "org.vibevm.fractality",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "fractality",
       "versions": [
         {
           "content_hash": "sha256-tree/1:94e19a3dc5d1b693ff43002f975961f786229dc3fb6ed3bf2afd76aeb0e1370c",
           "files_count": 807,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "tool",
           "name": "fractality",
           "registry": "vibespecs",
@@ -54,9 +54,9 @@
         },
         {
           "content_hash": "sha256-tree/1:ed21f4306f0f7b81dd6e37f4f68b5da7854fd707f050df8d3e254b9344e6452a",
-          "files_count": 3237,
+          "files_count": 1465,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-11-23T06:44:19.152971594Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "tool",
           "name": "fractality",
@@ -95,14 +95,15 @@
               "flow:org.vibevm.world/wal-specspaces@^1.0.0",
               "stack:org.vibevm.ai-native/rust-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "de615f3c8c05516edd528c6b31a82748e9dd8788"
         },
         {
           "content_hash": "sha256-tree/1:a023203cb8eea3629166ad21d0215de9cfcf63395e0e2403ca77c407f83e76fa",
           "files_count": 193,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-11-26T19:23:02.553737726Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "tool",
           "name": "fractality",
           "registry": "vibespecs",
@@ -140,7 +141,8 @@
               "flow:org.vibevm.world/wal-specspaces@^1.0.0",
               "stack:org.vibevm.ai-native/rust-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "c29cf099ff0ec5ccba73ae9fc64c3d9169e8b41c"
         }
       ],
       "latest_stable": "1.0.13"

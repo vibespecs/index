@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "manual-tests",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "manual-tests",
       "versions": [
         {
           "content_hash": "sha256-tree/1:b2bb48eb16931767dc13b925e92449d0ab6c1fe7c4d525c8379d1e11834a70b9",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "manual-tests",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:0a2c47057bf5c313947d74bfa3754718fffbd7d03b9f113b18999aa33d7b4f47",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:03.515250567Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "manual-tests",
@@ -78,14 +78,15 @@
             "walkthrough",
             "verification"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "9084af322805bc8bbacc0456e6274d8e6ccf9ce0"
         },
         {
           "content_hash": "sha256-tree/1:182b747c78894a7719bcd8d3bb4cec0ca44172b534f84f7b239cf32ca1560e39",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:24:41.761878233Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "manual-tests",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "walkthrough",
             "verification"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "78b75ccdbce6a0a6815e8fe3bf7dea8b78ce57fd"
         }
       ],
       "latest_stable": "1.0.13"

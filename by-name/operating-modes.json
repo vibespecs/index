@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "operating-modes",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "operating-modes",
       "versions": [
         {
           "content_hash": "sha256-tree/1:f8141eefd8e3eb76bff982065b66467cff5b7f306c8d600ba47275937153e901",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "operating-modes",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:4bf66e66acda8b8a565475eac4e3ad18fa8c9f19e90fafd70c6dec0099113a23",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:12.586920114Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "operating-modes",
@@ -78,14 +78,15 @@
             "posture",
             "safety"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "7bda8ec6bf8fea1d582c4335a9651feb216c7839"
         },
         {
           "content_hash": "sha256-tree/1:edc3057ccc39737ceedfd56b448baf066c65201de10008a9e6d26c876f162e40",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:25:01.175437416Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "operating-modes",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "posture",
             "safety"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "018256ef0efab8914cd5c906873bd2d51fe0ba37"
         }
       ],
       "latest_stable": "1.0.13"

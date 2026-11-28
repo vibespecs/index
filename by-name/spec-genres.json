@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "spec-genres",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "spec-genres",
       "versions": [
         {
           "content_hash": "sha256-tree/1:a4f109741371ec0f02296bf8515fc360a036e804333f0a9dda71629ae0da1db7",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "spec-genres",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:caccc28d60eaad687d1e01728dff0f716245a0412b0670794d6c79115b510f59",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:27.636226468Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "spec-genres",
@@ -78,14 +78,15 @@
             "documentation",
             "taxonomy"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "353dc5edb0d3d311eecd734574495128c64ef064"
         },
         {
           "content_hash": "sha256-tree/1:285cd7bb924f9104ca7a8062fec574f38d99198ac31a6d5a8fa52e9d2d274fdd",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:25:31.979508427Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "spec-genres",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "documentation",
             "taxonomy"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "6703a6e654acd3bda82ce8a298b15739be3c5ac1"
         }
       ],
       "latest_stable": "1.0.13"

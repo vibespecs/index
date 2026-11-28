@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "campaign-plans",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "campaign-plans",
       "versions": [
         {
           "content_hash": "sha256-tree/1:0958aff702a907784bf18262c9f1c1a0e0bb339f9406e1fa14b633cd71985615",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "campaign-plans",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:936dc1a73a1d80ade671764cd6c1b910bdceda1414283a3d8cb88c59d44f325e",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:24.921196045Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "campaign-plans",
@@ -78,14 +78,15 @@
             "phases",
             "predictions"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "9680d915ae47ba952a465a5eef848fb3f97d400e"
         },
         {
           "content_hash": "sha256-tree/1:5c7fe6702a108fe73f1f8ce03ed524b952e10328eb67a0ac2c867e4d236461ff",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:23:14.925404759Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "campaign-plans",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "phases",
             "predictions"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "0e4113d0e55d194842b00feddfbd7dce864b0fd9"
         }
       ],
       "latest_stable": "1.0.13"

@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "typescript-ai-native-lang",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "typescript-ai-native-lang",
       "versions": [
         {
           "content_hash": "sha256-tree/1:bbee9fbcfe6b6d5adb9291d7321680b486afe9d28b35a22fab453864b7f240c1",
           "files_count": 170,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "lang",
           "name": "typescript-ai-native-lang",
           "registry": "vibespecs",
@@ -52,7 +52,7 @@
           "content_hash": "sha256-tree/1:e8b83dc0e0f9f9c82c94561edfeec2b6963424c333a68079b1db2487642ea7b7",
           "files_count": 173,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-23T06:43:51.876365347Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "lang",
           "name": "typescript-ai-native-lang",
@@ -86,14 +86,15 @@
             "packages": [
               "flow:org.vibevm.ai-native/core-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "193c71abba6132ef5947c85bf3065c3a10f28199"
         },
         {
           "content_hash": "sha256-tree/1:027527d63cd9c6550024d8d490865dd0e830dc4ce901b6566fbe045763abdb68",
           "files_count": 173,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-11-26T19:22:10.210117569Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "lang",
           "name": "typescript-ai-native-lang",
           "registry": "vibespecs",
@@ -126,7 +127,8 @@
             "packages": [
               "flow:org.vibevm.ai-native/core-ai-native@^1.0.0"
             ]
-          }
+          },
+          "resolved_commit": "86c7a4081232460e0e7b1e4e79f1359010a47de2"
         }
       ],
       "latest_stable": "1.0.13"

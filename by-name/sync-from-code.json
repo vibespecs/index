@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "sync-from-code",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "sync-from-code",
       "versions": [
         {
           "content_hash": "sha256-tree/1:c068ab0517275cc6c7d11ce0e77e20c8dc9f038c6e6e4ae0832902b063ce0fc5",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "sync-from-code",
           "registry": "vibespecs",
@@ -47,7 +47,7 @@
           "content_hash": "sha256-tree/1:c9dbc7ca61c68c2db1188bb57dee210cd8c06eda502173a8bea0d9c21a724bc7",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:30.689433114Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "sync-from-code",
@@ -76,14 +76,15 @@
             "spec-drift",
             "discipline"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "61d88badb7c34f78708897022c83fc9a6ad3d761"
         },
         {
           "content_hash": "sha256-tree/1:a0793069144558ce28d387eb438b7ad9d685f7279376c7dd07ff4d7757c05c1d",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:25:38.238888689Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "sync-from-code",
           "registry": "vibespecs",
@@ -111,7 +112,8 @@
             "spec-drift",
             "discipline"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "2a9c8dbea2a4ceeb7020ac5a53a93f8c9d9b844a"
         }
       ],
       "latest_stable": "1.0.13"

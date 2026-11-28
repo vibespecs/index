@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "managed-blocks",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "managed-blocks",
       "versions": [
         {
           "content_hash": "sha256-tree/1:ce765d63e674cc98a03ab09c8b21f4f6c867007c03be1d8ef320578c6911c60e",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "managed-blocks",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:cdea2944737fdfdebc5e19025de8cd38718add5c74bacf9ff9a0d94d009f3cd6",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:45:00.501404147Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "managed-blocks",
@@ -78,14 +78,15 @@
             "tool-design",
             "non-destructive"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "b16018fef8469939fcbdb8a8ec86be0455e17111"
         },
         {
           "content_hash": "sha256-tree/1:bce2ebca01e42c7584b5ba4c517e785d899cd80541387a563286d54366d8ebbb",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:24:35.540555463Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "managed-blocks",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "tool-design",
             "non-destructive"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "76d22731741ae03d39643b04d90a8852a2c033b8"
         }
       ],
       "latest_stable": "1.0.13"

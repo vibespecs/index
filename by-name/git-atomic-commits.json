@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-11T04:07:47.747767036Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "git-atomic-commits",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-11-11T04:07:47.747767036Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "git-atomic-commits",
       "versions": [
         {
           "content_hash": "sha256-tree/1:6f454486ce7f3edcc208231b2b88fea61be6b65938ada1914a98ddfcb957960d",
           "files_count": 6,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-11T04:07:47.747767036Z",
-          "indexed_by": "vibe-index 1.0.11",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-atomic-commits",
           "registry": "vibespecs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:5c74b304f4fd3b35d9a6526e7a8b50f5d8155a0a758943df2e8a6a05388f514f",
           "files_count": 6,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-23T06:44:42.788550044Z",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
           "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-atomic-commits",
@@ -78,14 +78,15 @@
             "discipline",
             "splitting"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "ae508687d98b304f34bb754de4221cf1eac63b8f"
         },
         {
           "content_hash": "sha256-tree/1:d244dc8491443220003db6c7b457a018638f56830c762e2521c944646b380754",
           "files_count": 6,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-11-26T19:23:52.248101561Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "flow",
           "name": "git-atomic-commits",
           "registry": "vibespecs",
@@ -114,7 +115,8 @@
             "discipline",
             "splitting"
           ],
-          "license": "UPL-1.0"
+          "license": "UPL-1.0",
+          "resolved_commit": "90afed088095dc4953febf51ac4c195dbfda6a46"
         }
       ],
       "latest_stable": "1.0.13"

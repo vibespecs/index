@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-26T23:03:50.420311823Z",
+  "indexed_at": "2026-11-28T16:04:35.592914395Z",
   "name": "codex",
   "packages": [
     {
       "group": "org.vibevm.codex",
-      "indexed_at": "2026-11-26T23:03:50.420311823Z",
+      "indexed_at": "2026-11-28T16:04:35.592914395Z",
       "name": "codex",
       "versions": [
         {
           "content_hash": "sha256-tree/1:f3d5545ac5ff22980ec2aa3db7ba88cbd067af72bd8f97fff867a40a6ac3e991",
           "files_count": 2,
           "group": "org.vibevm.codex",
-          "indexed_at": "2026-11-26T23:03:50.420311823Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "codex",
           "registry": "vibespecs",
@@ -23,14 +23,15 @@
           "i18n": {
             "default": "en"
           },
+          "resolved_commit": "ec9aa454f257afc8c314a333eee8ecd885621e57",
           "template": true
         },
         {
           "content_hash": "sha256-tree/1:df308cb8fe191e375562b18abffd6b58f3f4edbff32b26df1b9b49b6f5d5e4ad",
           "files_count": 2,
           "group": "org.vibevm.codex",
-          "indexed_at": "2026-11-26T23:36:27.964167551Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "codex",
           "registry": "vibespecs",
@@ -41,14 +42,15 @@
           "i18n": {
             "default": "en"
           },
+          "resolved_commit": "8de8306fdf3ea314ac1dde96db868d85cb7d16be",
           "template": true
         },
         {
           "content_hash": "sha256-tree/1:6b09a19460fa5a710b9cc4bcf17deb49b80a8e756c41d96f73348a55dfce9379",
           "files_count": 2,
           "group": "org.vibevm.codex",
-          "indexed_at": "2026-11-26T23:04:02.409698Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "codex",
           "registry": "vibespecs",
@@ -58,14 +60,15 @@
           "version": "0.171.0",
           "i18n": {
             "default": "en"
-          }
+          },
+          "resolved_commit": "fc3408cfac9e36a5e26ae22ee26610c44d4d9411"
         },
         {
           "content_hash": "sha256-tree/1:32350189f456f6765ba9958864dc355674c8e3308ecdf2e7554e5207d1c6d639",
           "files_count": 2,
           "group": "org.vibevm.codex",
-          "indexed_at": "2026-11-26T23:36:39.860963883Z",
-          "indexed_by": "vibe-index 1.0.13",
+          "indexed_at": "2026-11-28T16:04:35.592914395Z",
+          "indexed_by": "vibe-index 1.0.12",
           "kind": "app",
           "name": "codex",
           "registry": "vibespecs",
@@ -75,7 +78,8 @@
           "version": "0.172.0",
           "i18n": {
             "default": "en"
-          }
+          },
+          "resolved_commit": "bbacf35b46342678128cfcef055e320a50eea2bf"
         }
       ],
       "latest_stable": "0.172.0"
