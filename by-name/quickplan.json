@@ -1,0 +1,61 @@
+{
+  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "name": "quickplan",
+  "packages": [
+    {
+      "group": "org.vibevm.sdd",
+      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "name": "quickplan",
+      "versions": [
+        {
+          "content_hash": "sha256-tree/1:30e9b66797038297be7a1df662d3c6fb29ec43f833cd2dc2812e08952248ce13",
+          "files_count": 52,
+          "group": "org.vibevm.sdd",
+          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_by": "vibe-index 1.0.15",
+          "kind": "flow",
+          "name": "quickplan",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.15",
+          "source_url": "https://github.com/vibespecs/org.vibevm.sdd.quickplan.git",
+          "version": "1.0.15",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "boot_snippet": {
+            "source": "vibevm/vibespecs/boot/12-flow-quickplan.xml",
+            "category": "flow"
+          },
+          "compatibility": {
+            "min_vibe_version": "1.0.15"
+          },
+          "description": "Multi-contributor campaign stewardship with advisory parallel analysis, targeted verification, recovery, and deterministic goals",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "planning",
+            "campaigns",
+            "multi-user",
+            "parallel",
+            "goal",
+            "verification",
+            "continuation",
+            "recovery",
+            "handoff",
+            "agents",
+            "viewer"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "2bb091392359d14d3efbde8a9923852a5f38015b"
+        }
+      ],
+      "latest_stable": "1.0.15"
+    }
+  ],
+  "alias": {
+    "group": "org.vibevm.sdd",
+    "name": "quickplan"
+  }
+}

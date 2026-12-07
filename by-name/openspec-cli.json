@@ -1,0 +1,51 @@
+{
+  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "name": "openspec-cli",
+  "packages": [
+    {
+      "group": "org.vibevm.sdd",
+      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "name": "openspec-cli",
+      "versions": [
+        {
+          "content_hash": "sha256-tree/1:077601d93451fd3163abaab8d2065df0d1213e4c78c3d26868cc69a55f3036a8",
+          "files_count": 4,
+          "group": "org.vibevm.sdd",
+          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_by": "vibe-index 1.0.15",
+          "kind": "app",
+          "name": "openspec-cli",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v2.3.0",
+          "source_url": "https://github.com/vibespecs/org.vibevm.sdd.openspec-cli.git",
+          "version": "2.3.0",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "1.0.15"
+          },
+          "description": "OpenSpec 2.3.0 CLI (@fission-ai/openspec), installed into an isolated Vibe application root putting openspec on PATH",
+          "homepage": "https://github.com/Fission-AI/OpenSpec",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "openspec",
+            "sdd",
+            "cli",
+            "application"
+          ],
+          "license": "MIT",
+          "resolved_commit": "f26625a35c4dd8c43c87480e83c3a177466a1f7d"
+        }
+      ],
+      "latest_stable": "2.3.0"
+    }
+  ],
+  "alias": {
+    "group": "org.vibevm.sdd",
+    "name": "openspec-cli"
+  }
+}

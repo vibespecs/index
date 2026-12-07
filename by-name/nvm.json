@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-11-28T16:04:35.592914395Z",
+  "indexed_at": "2026-12-07T20:43:06.411206372Z",
   "name": "nvm",
   "packages": [
     {
       "group": "org.vibevm.nvm",
-      "indexed_at": "2026-11-28T16:04:35.592914395Z",
+      "indexed_at": "2026-12-07T20:43:06.411206372Z",
       "name": "nvm",
       "versions": [
         {
           "content_hash": "sha256-tree/1:001739a8b41baebe9338493d78c0423cdf9637758d6a062ba780046905bf1583",
           "files_count": 4,
           "group": "org.vibevm.nvm",
-          "indexed_at": "2026-11-28T16:04:35.592914395Z",
-          "indexed_by": "vibe-index 1.0.12",
+          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_by": "vibe-index 1.0.15",
           "kind": "app",
           "name": "nvm",
           "registry": "vibespecs",
@@ -47,8 +47,8 @@
           "content_hash": "sha256-tree/1:bbb498d6075c15d5b83def9e9a3081764a5613c3c2477341d422183f94d333e7",
           "files_count": 5,
           "group": "org.vibevm.nvm",
-          "indexed_at": "2026-11-28T16:04:35.592914395Z",
-          "indexed_by": "vibe-index 1.0.12",
+          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_by": "vibe-index 1.0.15",
           "kind": "app",
           "name": "nvm",
           "registry": "vibespecs",

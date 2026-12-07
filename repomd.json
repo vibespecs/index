@@ -3,10 +3,10 @@
   "registry": "vibespecs",
   "registry_url": "https://github.com/vibespecs",
   "naming": "fqdn",
-  "generated_at": "2026-11-28T16:04:35.592914395Z",
-  "generator": "vibe-index 1.0.12",
-  "package_count": 105,
-  "version_count": 225,
+  "generated_at": "2026-12-07T20:43:06.411206372Z",
+  "generator": "vibe-index 1.0.15",
+  "package_count": 114,
+  "version_count": 234,
   "files": {
     "by-cap": {
       "kind": "directory",
@@ -14,532 +14,572 @@
     },
     "by-name": {
       "kind": "directory",
-      "entries": 105
+      "entries": 113
     },
     "by-name/addressable-specs.json": {
       "kind": "file",
       "size": "4400",
-      "sha256": "sha256:4beaa7c555502aa4a308390cf08025553987ee51d585b9fa649fecf9838c3823"
+      "sha256": "sha256:20e7361f3823cd7987ccd4027734f4d5094dc95f1f519c06acbc875b6f83277c"
+    },
+    "by-name/bounded.json": {
+      "kind": "file",
+      "size": "1784",
+      "sha256": "sha256:f6c042ba3f90a47166d0ca75a8a21cef054dbdaf5f3f26f37f84ba9e8284f639"
     },
     "by-name/campaign-plans.json": {
       "kind": "file",
       "size": "4466",
-      "sha256": "sha256:2d7d800f798d025106ba8a118cf2443369f8679211f4890a5a26de1cbeed31b6"
+      "sha256": "sha256:4355933c329cd3836af1599a18015e14bc94e570188291f8a9db06d27e3ae549"
     },
     "by-name/claude-code.json": {
       "kind": "file",
       "size": "3199",
-      "sha256": "sha256:4d57841c58c5c5edd258b7d654879701ee711f84340ce862c15ddfde5b918bd0"
+      "sha256": "sha256:67d2261a95a8e93561efecdf03add1f150ba43518658e669866a0706f673396b"
     },
     "by-name/claude.json": {
       "kind": "file",
       "size": "169",
-      "sha256": "sha256:d4893b91575eb41f1a9927cbccfb86696bd5e54b4e181facaa8a107d31bcd65b"
+      "sha256": "sha256:68d83051058820d7323b9e820a45bf15e3be8be54c9918b981c43275c5a90939"
     },
     "by-name/codex.json": {
       "kind": "file",
       "size": "3201",
-      "sha256": "sha256:1167b8b288fbeda032ec73fd9c6c4cdf74a38ccb366abd17228d63e19d95304f"
+      "sha256": "sha256:343b1214a19aacf35aef9cd0b52ac29b6dea129984e633c66e41ca3df775d380"
     },
     "by-name/codkit.json": {
       "kind": "file",
       "size": "1595",
-      "sha256": "sha256:aa1cbfdb1ddc135c8833d44e7322cdff7a885c111d4bf35118b16f132de8fb63"
+      "sha256": "sha256:96672f06ce6102378b9bc43f34c7b7ab839aa2f79fa6d2bdcff7409586637e1a"
     },
     "by-name/comparative-research.json": {
       "kind": "file",
       "size": "4433",
-      "sha256": "sha256:0703ff6a1daa521e472f7b2ca27220b63e47b7cd2cdde4af951856be04f0c5e2"
+      "sha256": "sha256:5514511a3e1bdf4b266c4e496599557be96a8aba9759976bcba0ee9580a4776a"
     },
     "by-name/conflict-protocol.json": {
       "kind": "file",
       "size": "4484",
-      "sha256": "sha256:29ee73a41c354635f78517fe67725b39d993f2566fa84eaca8fe89da2b15adc0"
+      "sha256": "sha256:f5f8600de9f9f439fb1da2ac416177fa56e061d4803e6bc935db665a0b88cec2"
     },
     "by-name/core-ai-native.json": {
       "kind": "file",
       "size": "4659",
-      "sha256": "sha256:7f3b5e5825c97e1ec2919b745a3039cb05de07fb98d0ed9aa00c459a4a6792cf"
+      "sha256": "sha256:c97cf303a73fa8546527c03b951f46f2029c4083c1c3f78a842e453e1d2da657"
     },
     "by-name/decision-records.json": {
       "kind": "file",
       "size": "4308",
-      "sha256": "sha256:e44926dc83a301a1fcfc4aa2ee4f6cb6edbfab68c7ffb7990d50d939aea3b808"
+      "sha256": "sha256:ac030b5018aa66b06a8843bec952b6bf38867c99706b9323f142fb6f9358432b"
     },
     "by-name/delegation-first.json": {
       "kind": "file",
       "size": "5465",
-      "sha256": "sha256:5f1c366a1c68655f3c7fe44fc52cdb62b39430bb3101440ab86a703859685215"
+      "sha256": "sha256:2425b41815b47e432e016db22e5632d21a5d1930282a309448ebe04765c73c61"
     },
     "by-name/delegation-rules.json": {
       "kind": "file",
       "size": "5158",
-      "sha256": "sha256:113f3f06a0126a9c13db4dbdf6732dae01595d2c300bd2dc3b2087182bca13bd"
+      "sha256": "sha256:bd2a0abf6a3e28657e382791481a1588798888f09c521484fd922ae845d35ad3"
     },
     "by-name/dev-runtime-docs.json": {
       "kind": "file",
       "size": "4428",
-      "sha256": "sha256:f5e5fc7c483b3b74068a47e48aaaf97f55a74691333f1563efc14463eb68c3bf"
+      "sha256": "sha256:ffe841d4542f44c4567559ce97038fada8dbab5129ee36c7911acdd23541601f"
     },
     "by-name/discovery-prompt.json": {
       "kind": "file",
       "size": "4494",
-      "sha256": "sha256:93a6b65e37026bf96372d5de88388d4ebf994dd0bb6e1537d11a3a85b7796045"
+      "sha256": "sha256:bf9a8e5a655021d5cb1ddb3f1184989adc19932385af0954ba41db7e4ce6a14d"
     },
     "by-name/fpf-common.json": {
       "kind": "file",
       "size": "1691",
-      "sha256": "sha256:4101fa8a3cf15f3f3f9857ba7fddb9dd8d5e03728acbd8a34f75521ae8f51bfe"
+      "sha256": "sha256:4467ddf2814b004b513585120264ad4dbc6175748774ad021d4aaa073dbf18fb"
     },
     "by-name/fpf-eng-adm.json": {
       "kind": "file",
       "size": "1928",
-      "sha256": "sha256:fa30a69d45b8505c371f93d8615535b2909b5e67ac23ca1c7b5bf2503fa39333"
+      "sha256": "sha256:cd8ee02f21ae77e2f5e747169a15b580c0c3ce0ae488b2b09526c2867559fca6"
     },
     "by-name/fpf-eng-cb.json": {
       "kind": "file",
       "size": "1903",
-      "sha256": "sha256:1b9da3a1665285ad1675ba64c33a26df51a46a07283be7ee09981a4af9fe1a54"
+      "sha256": "sha256:54560e85469a4d23c2ac56e5be47d5d82ffd6e900717c13739a2d48076b1a7f2"
     },
     "by-name/fpf-eng-cgov.json": {
       "kind": "file",
       "size": "1921",
-      "sha256": "sha256:0029dcec4d93fa754c70eeef69fd612b37d498437510960e3ad7604329b7e329"
+      "sha256": "sha256:9d07a6adf174e33db1517a79168f9dbe1a183c9d424048bfd304c215a9703d47"
     },
     "by-name/fpf-eng-chk.json": {
       "kind": "file",
       "size": "1876",
-      "sha256": "sha256:d144fb02734bc720e2ab411710d80591cf151efdde3314f7a0cd50e2d82273b0"
+      "sha256": "sha256:8b57221fe958de48e53e2524ee1812f899b9cbdb176de4a30e03030f85c04d99"
     },
     "by-name/fpf-eng-doca.json": {
       "kind": "file",
       "size": "2002",
-      "sha256": "sha256:ead0ebc971287c3508c36b3f4bfa1b84485f62697493a4d121e695461164aede"
+      "sha256": "sha256:2620c041a058317589c4abe329acc4572b5ff967217a47cb8acc3436bc8531d8"
     },
     "by-name/fpf-eng-dtm.json": {
       "kind": "file",
       "size": "1933",
-      "sha256": "sha256:e21a619f2cb87fb895ab698baefc4d3e1a253e58d1e9e79de271afdf96ae1c8b"
+      "sha256": "sha256:089b9947af9c90a6cbc186d102d8298decd581fad418e6c7c74cdf4a116cbad2"
     },
     "by-name/fpf-eng-eam.json": {
       "kind": "file",
       "size": "1945",
-      "sha256": "sha256:e21ba02ef110d48b4bf9ee3bf0f1b22833722d2c85f823c97dc5c6baecd6e562"
+      "sha256": "sha256:aa3ddfdf202ef88fce82edd1ab3b6f82ecef5c34e4d5cfccd8313c7c81771e40"
     },
     "by-name/fpf-eng-eco.json": {
       "kind": "file",
       "size": "1955",
-      "sha256": "sha256:31eb5560122c12b0d2ac65b3512e21821a1f1b538de7924787be07c177565527"
+      "sha256": "sha256:82d459700026e150f020ba332f32258e754e137cf4c22bb784147a9be5ce907b"
     },
     "by-name/fpf-eng-exd.json": {
       "kind": "file",
       "size": "1909",
-      "sha256": "sha256:6999c6fd46419331b6d4dd1fc470c3b3230d51e3a75f3c112ce09b52e229bb6d"
+      "sha256": "sha256:252248a6f93d3dfa7a2f8ad0d38d7e53bb185ebb6585652c036c6e211ce1d043"
     },
     "by-name/fpf-eng-fdm.json": {
       "kind": "file",
       "size": "1938",
-      "sha256": "sha256:744e108a0ea23231f0a68ab1bda1ca684645ba4318231a46b4b6802bef7c58f0"
+      "sha256": "sha256:5616565b4a655f5a2a9ec6dabcc76e7bfba971d964542d7dbcf10eb94c131416"
     },
     "by-name/fpf-eng-fin.json": {
       "kind": "file",
       "size": "1908",
-      "sha256": "sha256:c715d947bf1ca8abff2c61c00cfca6e52fe9d9500165753f0f065a5fb258af76"
+      "sha256": "sha256:980117f913a59e6ff15a8d74d87a2f7e6de6164b61305f7a4cf7a7a2d2bfbe54"
     },
     "by-name/fpf-eng-hcd.json": {
       "kind": "file",
       "size": "1945",
-      "sha256": "sha256:0681eec4a26412ed19f5020eed6456dffae6e7b426eab438cf270883e33a3aad"
+      "sha256": "sha256:6834e663e7652480b47851915be6c6705a034e7ee8552cbdeb7279d701219e90"
     },
     "by-name/fpf-eng-ma.json": {
       "kind": "file",
       "size": "1908",
-      "sha256": "sha256:efcaee1c3ddf70d809875d7bea2c3b99174e0ce19bf1b20f216eb8803104f00c"
+      "sha256": "sha256:9bee901652470f8b35b07ba701fddadd7bc910722ddad8a79fa630d73dd5c79a"
     },
     "by-name/fpf-eng-mdpe.json": {
       "kind": "file",
       "size": "1952",
-      "sha256": "sha256:955a2c590febc5fb96f43c2adf347a12c40ce5f9a6a6417c4f97018805046164"
+      "sha256": "sha256:c8fe32a3870e22a0d7755b68e7a2c1a4e2206f7d5fa5396c73a3c4f98996a348"
     },
     "by-name/fpf-eng-me.json": {
       "kind": "file",
       "size": "1903",
-      "sha256": "sha256:03ce8116f86a3d55493618d6ee5784fe4fc89a85e11a47b2470e12392dfe5655"
+      "sha256": "sha256:52e901b2d54d54c4e14d6a277cbe92d182a96e39438717b505ca29bae1eaf630"
     },
     "by-name/fpf-eng-mkt.json": {
       "kind": "file",
       "size": "1877",
-      "sha256": "sha256:8e8f4c47ea423aa02c262e64bac113aa036ad8105358d36e499694d54e7f530a"
+      "sha256": "sha256:f313e8604c46d38a592e5b8ed39cbd399b43e110b7a4e9ca02fc5c72ffbaa2bb"
     },
     "by-name/fpf-eng-mnt.json": {
       "kind": "file",
       "size": "1961",
-      "sha256": "sha256:73bcbe0b249c5534250ffa1dd14e13a6b06be5216b8c43a34e157d948d56cd22"
+      "sha256": "sha256:d142f79d1bad9333a744c5826c6229561eaeaac92168975a3600f1aa43b5c717"
     },
     "by-name/fpf-eng-oce.json": {
       "kind": "file",
       "size": "1951",
-      "sha256": "sha256:01ddcc3e16d6d10fce0ffd7bbbb50ebbd186fc3dd3e9f020684e12fd956fdb5c"
+      "sha256": "sha256:8282a6a4d0dfad4fd73e5ed564ca2398138210f0770e3f1ba1b16d5983f0cccb"
     },
     "by-name/fpf-eng-ops.json": {
       "kind": "file",
       "size": "1916",
-      "sha256": "sha256:3fd1c4ea2b99c70c79ed0b4aacf7b13c5631746862f1a70855356b2af0570d9f"
+      "sha256": "sha256:1669d754d15a6524a67de3908eb5faf207783923d1411695ff9e46f591f0069a"
     },
     "by-name/fpf-eng-psd.json": {
       "kind": "file",
       "size": "1957",
-      "sha256": "sha256:4f337286aa23c1c7b0942cfd5e132f64e0b9831c20303b6f7f0e98253bf26489"
+      "sha256": "sha256:faa4c32ba2bc92b72f089e76f7913f1a74483148612df5c635ecf103eb270565"
     },
     "by-name/fpf-eng-rhy.json": {
       "kind": "file",
       "size": "1910",
-      "sha256": "sha256:0dcbee46310d33f3e62ea21558d9a6701d7b5a8b4043b05f7b007f570d8ad1ef"
+      "sha256": "sha256:6ba7985149c25508c76d363f1af9fd1c61e70c5afec370965708bc91e8493bf9"
     },
     "by-name/fpf-eng-rmp.json": {
       "kind": "file",
       "size": "1936",
-      "sha256": "sha256:bbcc2e7a5922094f4e764f65628c0b95853a4cf68c89f251efc3ce5a1a15fff6"
+      "sha256": "sha256:be3d5f759285140cc364c1eef33a668d7d3d8525214ce1dfd85a2fde00c5be2b"
     },
     "by-name/fpf-eng-sie.json": {
       "kind": "file",
       "size": "1953",
-      "sha256": "sha256:68109fd532918ee41267e84bf9828bab629b34e97d69822dcdf008244da552d9"
+      "sha256": "sha256:c10b21c3e5aed68a8fcfaee07d98b8c6eed2f8763399dbd1b5df408aa24f69f0"
     },
     "by-name/fpf-eng-som.json": {
       "kind": "file",
       "size": "1921",
-      "sha256": "sha256:a2215e7e78dbcd2429d0e14677b22a9cc9f6e2a06364305fa6fcfbde1036a85f"
+      "sha256": "sha256:edce1cabb8be9548012e909d613a184289e3bdc66895e6380167bf61de3a47bc"
     },
     "by-name/fpf-eng-str.json": {
       "kind": "file",
       "size": "1875",
-      "sha256": "sha256:f08d87e28a881dbbd3927d4c830f372bdfb1f58c22f075847a74ee80578a8c04"
+      "sha256": "sha256:fce38a9fe4b47fc309129120352776f607780b15888280e21d1a44b5a543b226"
     },
     "by-name/fpf-eng-syse.json": {
       "kind": "file",
       "size": "1920",
-      "sha256": "sha256:3bd070675f7a1fd4ddbe3118e2275da6d59ba26ab61b50ca5e1ac839751a6c86"
+      "sha256": "sha256:63f3a78053cac102daf02a488f541fa61aea2fcd4ffed0a8fe33be070959ae5a"
     },
     "by-name/fpf-eng.json": {
       "kind": "file",
       "size": "3024",
-      "sha256": "sha256:de211e5f4a41ce38715088fe54046727a7f396770fa6ff13676b79ed74a4c554"
+      "sha256": "sha256:8a2bfc056ae1b4bcf92a64f29ce17b239c44c891d1dc0ffd86e92a8df8a818fc"
     },
     "by-name/fpf-mcp.json": {
       "kind": "file",
       "size": "1360",
-      "sha256": "sha256:d5e8adaac97d605a19fe4626afc00f0182166fd0a06c53da266645285e3a916c"
+      "sha256": "sha256:0b82054f9289de5e51759af411e45523586c31146d2a355d324e9ac57ef4859e"
     },
     "by-name/fpf-nstd.json": {
       "kind": "file",
       "size": "1926",
-      "sha256": "sha256:bcf0efbcef120a97827fce3ed73edee27100f46d9f90ba4427bf0c5eaadf6eb7"
+      "sha256": "sha256:8e7da1ca6fb42f4422082e93b004b2f9cc820aa58bf36e9382c98cebce7cd916"
     },
     "by-name/fpf-spec.json": {
       "kind": "file",
       "size": "1874",
-      "sha256": "sha256:ac80c0f30eb68d8d4ac47de8083bf3a42bc2ad82216bd3900ae7680ced588479"
+      "sha256": "sha256:1b62a869ae16430e850de92905ae418e8dbbcb70e1d928bf27c3a9f277ebaa21"
     },
     "by-name/fpf-think-cmp.json": {
       "kind": "file",
       "size": "1913",
-      "sha256": "sha256:d6c0e349946347f8dea28ba1bc956af96fd44c54c572eda562eaeb4511b046a3"
+      "sha256": "sha256:6fb42ebd5ece101e461b723e6da1d716063b646a811cd85c1c278f59ee4205e1"
     },
     "by-name/fpf-think-math.json": {
       "kind": "file",
       "size": "1918",
-      "sha256": "sha256:2ca178efc756dcbd516ef3b5b0372f5c5b545f1417916b1cbe2727ce849aba7b"
+      "sha256": "sha256:f4219297c7ed31b0efc85eb611c98c23dd149e5f0c29931a12466442652d0d22"
     },
     "by-name/fpf-think-mmp.json": {
       "kind": "file",
       "size": "1911",
-      "sha256": "sha256:fce4406bbd6c19802a285a0b4e939eb00b202b1834a4b7724ef16c9fd15c706b"
+      "sha256": "sha256:12784e2f166ac0509a4c3ce53cad157630d116bd1ea1e7f32b70532fa02f952c"
     },
     "by-name/fpf-think-not.json": {
       "kind": "file",
       "size": "1912",
-      "sha256": "sha256:4e536b46ffaa66523c9d337026372e2860afe008d7791c58fc834ccb3b259436"
+      "sha256": "sha256:e0ad972f9ab9b37555e5d6a34981995e609440b0f934a71defb7ceb7a64767c1"
     },
     "by-name/fpf-think-phy.json": {
       "kind": "file",
       "size": "1903",
-      "sha256": "sha256:fef997e02de0720566cbfe8e7b197e95d53dc64e3eea47bf0ccbf897e9c119f4"
+      "sha256": "sha256:ac0bb47a3ab498936830b4b5945b3c0148991444eb429a96ac061be7bab9818f"
     },
     "by-name/fpf-think.json": {
       "kind": "file",
       "size": "2046",
-      "sha256": "sha256:6e21b0ab586b0af3b61ee9d2071b363e6691d712040dc8a64a4f00240f57ae12"
+      "sha256": "sha256:d9632da0d9e17bcee484f39c0644feeab1734a3733aca6ad231138ad631f98de"
     },
     "by-name/fpf.json": {
       "kind": "file",
       "size": "2005",
-      "sha256": "sha256:2eb59357f7defcfaa3764c3e37cc38da77b357f41d9ac9b123005cb693a5557e"
+      "sha256": "sha256:9a71acf70837011a1ea12c0711a8b889f1eb480deae5bddd4ee4443e0ad9d628"
     },
     "by-name/fractality.json": {
       "kind": "file",
       "size": "6187",
-      "sha256": "sha256:0a471a524bddb553cc20910eaad59db1816a100f047eeb3f193a0519232c9a09"
+      "sha256": "sha256:40a42d20ad306c59e8457c2a7c2f63445614eb96360cbd00911bc93d277740c2"
     },
     "by-name/git-atomic-commits.json": {
       "kind": "file",
       "size": "4672",
-      "sha256": "sha256:e82dc68d53a0bb2cdf91e9da95ae430e912febd36cd9ddc8562570a9f871e726"
+      "sha256": "sha256:d2a00ac862bfbe4f8e1430fa20e711d29f5f0ccfb554c9d4d8fe56587619949a"
     },
     "by-name/git-attribution-policy.json": {
       "kind": "file",
       "size": "4506",
-      "sha256": "sha256:030038a4a8b7b31e65c4f53d18af3e431403a1a1792bcdf3d5d15a9ee540ac94"
+      "sha256": "sha256:d508415e62a2f285fc4d5ea49f8c3db1b32f13095f5348961f018433c582094f"
     },
     "by-name/git-autonomy.json": {
       "kind": "file",
       "size": "4621",
-      "sha256": "sha256:65b497219760750d2dc64474bb762f30ce36bfa5321fa1cb867ae60faa7bdb0c"
+      "sha256": "sha256:ca03418abed7f2434a1fb19b823e1691fd951fd03535a824db7161800200ea55"
     },
     "by-name/git-conventional-commits.json": {
       "kind": "file",
       "size": "4642",
-      "sha256": "sha256:400032b5de61852c873a27d8ac6b322151f6a02cb97b346cd1a12524630e55e6"
+      "sha256": "sha256:8bd725a537e5783f07065dd381061687b65b826a3790c0ee26252b3f2d26f4c5"
     },
     "by-name/git-practices.json": {
       "kind": "file",
       "size": "5591",
-      "sha256": "sha256:44f18520e235da8049c99707973f946bd1f417aa840dd6903c5a211cd604d115"
+      "sha256": "sha256:c579b2c7f4061b7c2376103dd1bc58022935ce3d7c603552c1f88d3a04db7b9c"
     },
     "by-name/go-ai-native-lang.json": {
       "kind": "file",
       "size": "5280",
-      "sha256": "sha256:6a188a6754f8b995222ca449a7cb7172a26166991460ccb1a0d493bc172b8982"
+      "sha256": "sha256:dbfa6130e7f639a833e164cd4fd46e3d531ada22a22cd3c9e3f185175e73be48"
     },
     "by-name/go-ai-native-mcp.json": {
       "kind": "file",
       "size": "4554",
-      "sha256": "sha256:3a1c1c9879b92782ba10c0644138a447da969ffc707d428fe5d13ed61988b5ae"
+      "sha256": "sha256:15545e585b8862e976f4b646385bacff7f3d2abfdf2b62515d52c7a3e2904355"
     },
     "by-name/go-ai-native.json": {
       "kind": "file",
       "size": "5214",
-      "sha256": "sha256:864cad183a2f955188a1eaa7af2450cb2c10fffb192f4bd875c970b77f6f0ebf"
+      "sha256": "sha256:eb9f7e99f18139c44f2f257c5b0411ac9d1fb04758f16ecfb28856a7b87196c2"
     },
     "by-name/health-audit.json": {
       "kind": "file",
       "size": "4354",
-      "sha256": "sha256:12def55a8c5a7dcdc9d5d261bc60ded216171a854875767a9297c2dca36f49bd"
+      "sha256": "sha256:5ee1a75a4fad51d5c1cc906987ee12032e4b9f8e31bb57b6eb0343c9e56290c0"
     },
     "by-name/hermes.json": {
       "kind": "file",
       "size": "1056",
-      "sha256": "sha256:0ab4ce990e8b62365f7f14f62f63816e299474db331a4bd5db6428b0820a3ec7"
+      "sha256": "sha256:948765e337e31292bc4a5f43981e40a6ac5b24a2e8f5472285a7346948e37775"
     },
     "by-name/jtd-codegen.json": {
       "kind": "file",
       "size": "4380",
-      "sha256": "sha256:6945f90c1a1474e33cd7f41ec368788466a7a00f944d37eeb6589d64e7e0d560"
+      "sha256": "sha256:904ed89f81143f1aa5f8b88012fc7b4dc11a1a87e4f5b739ba305fa1b6072cd8"
     },
     "by-name/licensing.json": {
       "kind": "file",
       "size": "4345",
-      "sha256": "sha256:2ebb3dad3360d3383875a3b523e5272373e2013c05277d53660166914c455e7b"
+      "sha256": "sha256:1fc1b463260cdad27aded9829125703e3b628aef9b579169cc5ccb9bb89ff410"
     },
     "by-name/managed-blocks.json": {
       "kind": "file",
       "size": "4436",
-      "sha256": "sha256:957487ee543a00886ac5ed89cf6582061dc1e153c9c101e99af33bf26e1ca4a1"
+      "sha256": "sha256:263c03844956ae8171447cb9e95733a9df63bdbdab77e9a8bef8b3e9b7a85912"
     },
     "by-name/manual-tests.json": {
       "kind": "file",
       "size": "4318",
-      "sha256": "sha256:535c1cfdc3acceb64decd3bac6e1eee2c6cae64314c4cc4f595eed83fee2f779"
+      "sha256": "sha256:7d1c01b4cdfc08edb7e411c40d399cb40d7c12ffb9e59cf6c34a6e2ed02ae0fe"
     },
     "by-name/mingw-w64.json": {
       "kind": "file",
       "size": "1519",
-      "sha256": "sha256:b6b34fe2d9e55eaace18116c1e9a3103f94c45ce8a4211e251e4e94a5f3c3ecf"
+      "sha256": "sha256:fba7b4f88a4de12050c64fdcdc344188a50aa44438da0dca4eadcae2f48c150f"
     },
     "by-name/multi-user-planning.json": {
       "kind": "file",
       "size": "4835",
-      "sha256": "sha256:d791724c60a9aba440d6042e7b768e31cccac89602075db92197928b1f2d367b"
+      "sha256": "sha256:908336a81fafb4ba0a4b23f010db36d0ff30bf9cb6f4b0a939a2d71b6713d504"
     },
     "by-name/node.json": {
       "kind": "file",
       "size": "11570",
-      "sha256": "sha256:4741dcbdd670720472bf74d34bf3179820580a9b59e994d9dc8b549427638ffc"
+      "sha256": "sha256:bc07e2e50fc3db1bf65e8d0e0929d7e4f8c0c0002b79f8a80ece3b298e2a992d"
     },
     "by-name/nvm.json": {
       "kind": "file",
       "size": "3051",
-      "sha256": "sha256:9c1691bd8d3d0a116c495c7e97a0258cd16af1d26a80a62cff66fd9b2d2dd4dd"
+      "sha256": "sha256:fd62172c8f2118cf4930afff9725dedb992979c9f395df5d2e6beb88ecb34adc"
     },
     "by-name/omnichannel.json": {
       "kind": "file",
       "size": "4547",
-      "sha256": "sha256:ce0b141062031e52d94af0f46beef4536170e1307aeba22116e8ac3b144ac39f"
+      "sha256": "sha256:8ea91531e69eacb448a09a0011594ffcfe82fe3f51f87d076f6c20ef9b411208"
     },
     "by-name/opencode.json": {
       "kind": "file",
       "size": "8152",
-      "sha256": "sha256:16950ba75cb8ecfb7ac17c2f74b5e30d4d5f8147d714176853bb76fd969ca852"
+      "sha256": "sha256:4cdfd4c40174b86dd0cca0125b90a47abf52ef1ae76b0b8b0d8df86fb062e53e"
+    },
+    "by-name/openspec-cli.json": {
+      "kind": "file",
+      "size": "1581",
+      "sha256": "sha256:e5965a414abe63ab9abd7c6d792fe72174d53fcb849b0b8e7f06b0e90a430840"
+    },
+    "by-name/openspec.json": {
+      "kind": "file",
+      "size": "1560",
+      "sha256": "sha256:2ad67c3bcbafa9ead87e72d56084dea9f4ca993c702a3e15dec2ea1b395f5a90"
     },
     "by-name/operating-modes.json": {
       "kind": "file",
       "size": "4342",
-      "sha256": "sha256:e97017057eadd81ae3860eb748db970b4cebe8c3a4fe455618973242caeb5967"
+      "sha256": "sha256:927a596056fc4516c487112ee0e3f85fc8700212dafc4e127b4b023f81ff74dd"
     },
     "by-name/pi.json": {
       "kind": "file",
       "size": "3128",
-      "sha256": "sha256:69603f045c506cd302fe923a2ed024591097589e1076b16e4a86d9e608ac3d23"
+      "sha256": "sha256:d164941dbc64d14f14a48f031e716c77def4009273ed9b2b97701ab2b25405af"
     },
     "by-name/pxnode.json": {
       "kind": "file",
       "size": "1579",
-      "sha256": "sha256:ef6b7ab8cfaaba00d6cc0797fb1642e5856242e9b9dbf1247e2dc58746534900"
+      "sha256": "sha256:528208a9f3eda6fddb234fdc51fa143b2b061f35ce013cbd5f8f3b37e6d0dcef"
     },
     "by-name/pxpip.json": {
       "kind": "file",
       "size": "1603",
-      "sha256": "sha256:dc60e15c42a3a720648015fddba5dd1426d284b3dec9bf31310a019a1c363ad9"
+      "sha256": "sha256:46a36032dadcd3af64e8f2af0a52c7bb1ab60f75ab3c5bb7267ad3ef2b93393e"
     },
     "by-name/qualified-naming.json": {
       "kind": "file",
       "size": "4428",
-      "sha256": "sha256:255bef60fcf3ecbf7c9ad4e85cca1dad81e9190fb1ddff94800ca4ddf18a0d5e"
+      "sha256": "sha256:435355cef145a6fc5d6014cedcfddd6d0702011f95eb200c72cdc0bccc6c4993"
+    },
+    "by-name/quickplan.json": {
+      "kind": "file",
+      "size": "1841",
+      "sha256": "sha256:19ae1e2e9c5916246a2d3a3ba4e8f5b49f86cf73aad3d353fbb59c90789e0500"
     },
     "by-name/qwen-code.json": {
       "kind": "file",
       "size": "6881",
-      "sha256": "sha256:d7da6e06ad868e40c0f4e8cc77265fda707ea351480fd934392177566e8e7d25"
+      "sha256": "sha256:431138d6e9fc86844656280736b90958ae3a29764931a425c974d4c2b4eac03a"
     },
     "by-name/qwen.json": {
       "kind": "file",
       "size": "163",
-      "sha256": "sha256:2cf60d4cade674cd20433789b51d9c3c9e560cd4b718b80ed033999eb8729ea8"
+      "sha256": "sha256:9d0c6c5f1a445477a391be35be155f11feec60de85020995ae2569ea8e34f52c"
     },
     "by-name/redbook.json": {
       "kind": "file",
       "size": "8493",
-      "sha256": "sha256:6b1ac635e36a9da78e71a7b4c9a6ac7913be7bfdaf3041ab1042f9f0a61f231f"
+      "sha256": "sha256:fd60a374e335f0a144b084004d2090a3e70e66bf279f006a8d434c0bc155d4c1"
     },
     "by-name/rust-ai-native-lang.json": {
       "kind": "file",
       "size": "4963",
-      "sha256": "sha256:60bca92af7db5e939ebda9d27cc0f803b5145320057ccb2ea936c4c8309c4a77"
+      "sha256": "sha256:53de99f17c1b55503f7f892691fad95413c3f8f371e34830a29230a4cb0705b6"
     },
     "by-name/rust-ai-native-mcp.json": {
       "kind": "file",
       "size": "4528",
-      "sha256": "sha256:aa831fa203bcac061776acb8c782bdfd57c55867085b96b0be97abf70fda72cf"
+      "sha256": "sha256:d6f813cdec9bc88e82774fca329f1a75fe8028ba20e36c202e4bb2e63a606a52"
     },
     "by-name/rust-ai-native.json": {
       "kind": "file",
       "size": "5200",
-      "sha256": "sha256:4b218496417686fdd5651eaf25c2efdb036fb658e3c92436de109e19fe701901"
+      "sha256": "sha256:db71941829438e6b18c9f50ea5574a2fcab18c0569ec407ac8a308da6cf5a473"
     },
     "by-name/secrets-hygiene.json": {
       "kind": "file",
       "size": "4393",
-      "sha256": "sha256:d569184faf699490e4109b4f4492f89f2f83c1a948ef482988ad294bf0af9ff0"
+      "sha256": "sha256:642dd53f6eddaeb105d376cb5fcb381dac654e1fd9471941bf81c956179419d6"
     },
     "by-name/skills.json": {
       "kind": "file",
       "size": "2152",
-      "sha256": "sha256:d0ef95f14f3d04bdab97a90916a06290d5a02f3ceb3434936dc43cf4e4556b8d"
+      "sha256": "sha256:85f6276a1f8522f5e4cd4f2951cbe748cb632c337bd6fc19bf1c59c56f524fd3"
     },
     "by-name/source-mirrors.json": {
       "kind": "file",
       "size": "4358",
-      "sha256": "sha256:1b56178cf3c0b31df9145d2abd1c5936bd698f2d6108e63591339ddc975ee861"
+      "sha256": "sha256:b400bc22a67a053e80a73f13b0efd74647ecf68ba48b7e271274145093ef041c"
     },
     "by-name/spec-genres.json": {
       "kind": "file",
       "size": "4340",
-      "sha256": "sha256:9ba32ab4447a5f09b56ef177f52678021f35137147beb413f796c22f4cea2e58"
+      "sha256": "sha256:df1d600a584a930b2ea7deddc0d81d912507f26b69f036867db272912262205d"
+    },
+    "by-name/specify-cli.json": {
+      "kind": "file",
+      "size": "1621",
+      "sha256": "sha256:178e058aa05763ce5714507e0044bb4a25509f4e475f4c189bc23156f9ae305d"
     },
     "by-name/speckit.json": {
       "kind": "file",
-      "size": "2141",
-      "sha256": "sha256:d65bab3c7f71608255f996305bd8c9c083d165dac92dc4e9f77111f72d98d74c"
+      "size": "3515",
+      "sha256": "sha256:088a5311786dcf65f3b08d7c4ec46b553582c7a59551fdd77e660cd5c392dbe6"
     },
     "by-name/sync-from-code.json": {
       "kind": "file",
       "size": "4157",
-      "sha256": "sha256:c15f3bb932bf21446f22b49a763baf3598eeff61beda059a51b3d196c8bf3522"
+      "sha256": "sha256:785abe1fda8b8be5c5a02eecf6d4421f2d01ac76638e4c6dfc3c76fd6201fb67"
     },
     "by-name/tool-design-lessons.json": {
       "kind": "file",
       "size": "4503",
-      "sha256": "sha256:a32a74b65f53fcb5c27626fe8b20a505276474ac8efcfadf1a3f8c3eaeffa392"
+      "sha256": "sha256:3f057e3d3a1534b2f6a008a035c6d07d46f6cbf779266ed5332b57c03ce63777"
     },
     "by-name/two-process-model.json": {
       "kind": "file",
       "size": "4400",
-      "sha256": "sha256:f30c5adfc641e877d98f63621bbfe098dad44c1ba005cd811f05391cd89bca07"
+      "sha256": "sha256:cf67f089436892fab1a49e2a7dd4cbf687228cba10f3159c1e97a987e9ab0436"
     },
     "by-name/typescript-ai-native-lang.json": {
       "kind": "file",
       "size": "5383",
-      "sha256": "sha256:064035f6fcefa364785d83be03561c194fd3df5ea15f58d022de630a5c5a1ccd"
+      "sha256": "sha256:d70dc5a394b77ae544f3e898048b88a03f684e373bab723aac731933ca95b22e"
     },
     "by-name/typescript-ai-native-mcp.json": {
       "kind": "file",
       "size": "4648",
-      "sha256": "sha256:fa0d4458eca0debdc8905aefc7880acdbb8d0427752d500218d6f2e8cab183e2"
+      "sha256": "sha256:4e206913c7f3e34f44626c5307d4ebac58d1aa2b0d0ee59b4b0c64d2c6946c22"
     },
     "by-name/typescript-ai-native.json": {
       "kind": "file",
       "size": "5356",
-      "sha256": "sha256:3950c024960c567ea933e95366a37b2f9172ef19f692541813556d38085f6c9f"
+      "sha256": "sha256:073f1d08057832332ac72ee77c3daafe037cfd841acba54a5001e293d790063c"
+    },
+    "by-name/vibeopenspec.json": {
+      "kind": "file",
+      "size": "1510",
+      "sha256": "sha256:bb9ace9cb6dc315a62c58be1e7b89d417c21402797eeb6dbae003954e792c3b0"
+    },
+    "by-name/vibesdd.json": {
+      "kind": "file",
+      "size": "1653",
+      "sha256": "sha256:f93f9a62683de2f0a244fd66fc3a416d9e2fe4893cf6361951db799ead7c6282"
+    },
+    "by-name/vibespeckit.json": {
+      "kind": "file",
+      "size": "1495",
+      "sha256": "sha256:6265859731db153d09d96b8991b7ee6b5066e7c8aed4d75c9deb59dba2fb492f"
     },
     "by-name/vibevm-docs-ru.json": {
       "kind": "file",
       "size": "6874",
-      "sha256": "sha256:d9699b7661e6d7ac614baa66380b8fd9d5ff82afd67e6d121f8a6600e99273a2"
+      "sha256": "sha256:1504949c0d520296b144c9887bc36c6f2efddf138ac4896fb16b69f606faaa65"
     },
     "by-name/vibevm-docs.json": {
       "kind": "file",
       "size": "5002",
-      "sha256": "sha256:1bd91036fc6445b857957105776b32ab6471d3b0383524202960773fce8439fe"
+      "sha256": "sha256:9647a9083c1ca216f3aa0ee8ab9ac1ba5d8cd8037d574d8d0de97d1f65aea8ca"
     },
     "by-name/vibevm-package-generator.json": {
       "kind": "file",
       "size": "4670",
-      "sha256": "sha256:0835ed4a92b838a899e9db732e9406bd1660239a13eac9ff39e21ce027fc3bae"
+      "sha256": "sha256:b7ef4b20f90454fdb0d5590f3d1a1b9e50e01f8be2a0a2d0e39e503f2ad3c3c6"
     },
     "by-name/vim.json": {
       "kind": "file",
       "size": "1408",
-      "sha256": "sha256:70693c8f5f1dd11899f475983ec8ecafa0754deeb6d64c6c7f11a83a78378768"
+      "sha256": "sha256:4d07f7df53ea34a71d58d9700d4ea521d267c00cba9d2c6b721fda21cf05be03"
     },
     "by-name/wal-specspaces.json": {
       "kind": "file",
       "size": "5080",
-      "sha256": "sha256:f6952a235af5b870279b3985e8cab39c106fbcb91f94da5b6121e2ea3702d0d4"
+      "sha256": "sha256:ce4396fb2afb2c4bc688243f7c55cbbe594c78de2d443f736f6df31108db883d"
     },
     "by-name/wal.json": {
       "kind": "file",
       "size": "4315",
-      "sha256": "sha256:bc2109d795329712c1b12b9ae9d3c77be9d13a5a8010c7328a633bd2c439ecca"
+      "sha256": "sha256:5698834113e3d91fb273f6e47c51c77b7d1e56822240ca500b28db625119d2ee"
     },
     "by-name/web.json": {
       "kind": "file",
       "size": "4633",
-      "sha256": "sha256:7b93a0fadd4086f355c8bfad291a2e5b98b4f43ec0c29ff89da5986743442c1e"
+      "sha256": "sha256:85ec353f59d6a3cb4cb32493fbfe8d2a977dab2c0b881429f09fdcb69c154e9a"
     },
     "by-name/working-rules.json": {
       "kind": "file",
       "size": "3203",
-      "sha256": "sha256:f61bd976713fd65be206f48a4007639244150dc111239faaf85b872fe3636d4f"
+      "sha256": "sha256:1e6dcc228c3659b79113075908e8c9c22e2728497b4e19677d1b5a3e203cfda5"
     },
     "by-name/zai-glm-claude.json": {
       "kind": "file",
       "size": "4352",
-      "sha256": "sha256:4095e235ccd7656fd01f8b97ba4b2f8a96810ddfb88523431e6fd695e4f913d2"
+      "sha256": "sha256:5f10f6b63f3bdcf993b745d182c88e8d3064c0d751840b22d69a04620820b5f6"
     },
     "by-name/zap.json": {
       "kind": "file",
       "size": "2585",
-      "sha256": "sha256:628befe1d9c71b3e7cd5aa9e9668d3d77027c035267c31b8f0c82dea7e1e1367"
+      "sha256": "sha256:2036ae2d33ac05b2cdc339f9c8a0bf33da08dd23b3f3a0db49a84d9dd4536f6f"
     },
     "by-purl": {
       "kind": "directory",
@@ -562,13 +602,13 @@
     },
     "primary.jsonl": {
       "kind": "file",
-      "size": "226143",
-      "sha256": "sha256:3c2d2b2f1c82dbdc661f21809f528c1974ea5e3048f1385d925663ba7f159ca0"
+      "size": "233699",
+      "sha256": "sha256:255c0d6e81c6b923aa0a9e93e9791a044bc883b9724ade68fd1dad85aadc9a1c"
     },
     "primary.jsonl.gz": {
       "kind": "file",
-      "size": "31303",
-      "sha256": "sha256:684962aaedca766f57e06d7d8eea77c1bfe7b38ea398539b671987b8ec2ff922"
+      "size": "32778",
+      "sha256": "sha256:b5ea620440ef3402522480775462fecf10b5bca50e561064c45fedc34c95220f"
     }
   }
 }

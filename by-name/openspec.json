@@ -1,0 +1,52 @@
+{
+  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "name": "openspec",
+  "packages": [
+    {
+      "group": "org.vibevm.sdd",
+      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "name": "openspec",
+      "versions": [
+        {
+          "content_hash": "sha256-tree/1:b677f29ee158c9aabf02b2305ae3c6c9d4d0f1d461c110669dd281511090cf95",
+          "files_count": 5,
+          "group": "org.vibevm.sdd",
+          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_by": "vibe-index 1.0.15",
+          "kind": "flow",
+          "name": "openspec",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.15",
+          "source_url": "https://github.com/vibespecs/org.vibevm.sdd.openspec.git",
+          "version": "1.0.15",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "boot_snippet": {
+            "source": "vibevm/vibespecs/boot/20-flow-openspec-classic.xml",
+            "category": "flow"
+          },
+          "compatibility": {
+            "min_vibe_version": "1.0.15"
+          },
+          "description": "Preview project-local setup with an existing OpenSpec installation.",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "openspec",
+            "setup"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "2338f7488597ca1ca0c56d2001518ea0418fff7f"
+        }
+      ],
+      "latest_stable": "1.0.15"
+    }
+  ],
+  "alias": {
+    "group": "org.vibevm.sdd",
+    "name": "openspec"
+  }
+}

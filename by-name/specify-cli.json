@@ -1,0 +1,52 @@
+{
+  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "name": "specify-cli",
+  "packages": [
+    {
+      "group": "org.vibevm.sdd",
+      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "name": "specify-cli",
+      "versions": [
+        {
+          "content_hash": "sha256-tree/1:d64a576bd7d1f445bc597e366386388dfd44790a3f5dea3fc550f3b732c71892",
+          "files_count": 4,
+          "group": "org.vibevm.sdd",
+          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_by": "vibe-index 1.0.15",
+          "kind": "app",
+          "name": "specify-cli",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.4.8",
+          "source_url": "https://github.com/vibespecs/org.vibevm.sdd.specify-cli.git",
+          "version": "1.4.8",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "1.0.15"
+          },
+          "description": "GitHub Spec Kit 1.4.8 CLI (specify), installed in an isolated Python virtual environment as a portable Vibe application putting specify on PATH",
+          "homepage": "https://github.com/github/spec-kit",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "speckit",
+            "specify",
+            "sdd",
+            "cli",
+            "application"
+          ],
+          "license": "MIT",
+          "resolved_commit": "6545a325243254866fd5e5ba42276ff0998ad574"
+        }
+      ],
+      "latest_stable": "1.4.8"
+    }
+  ],
+  "alias": {
+    "group": "org.vibevm.sdd",
+    "name": "specify-cli"
+  }
+}
