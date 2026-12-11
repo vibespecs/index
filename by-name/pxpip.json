@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "pxpip",
   "packages": [
     {
       "group": "org.vibevm.pxworld",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "pxpip",
       "versions": [
         {
           "content_hash": "sha256-tree/1:cf8aa7a09984e64524642d32c61ff1250bbe82e0a4dc4bfba23c873acc6e5f92",
           "files_count": 11,
           "group": "org.vibevm.pxworld",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "pxpip",

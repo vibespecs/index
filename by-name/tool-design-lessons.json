@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "tool-design-lessons",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "tool-design-lessons",
       "versions": [
         {
           "content_hash": "sha256-tree/1:e77db029e4ab66a5de85b74d13acc477ed6c268ab7ac94cdc7cc030f06622410",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "tool-design-lessons",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:365c1bf87ce7188ac04f7a3e771e31905934135a35f1bcc57d8bd058e1e67b99",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "tool-design-lessons",
@@ -85,7 +85,7 @@
           "content_hash": "sha256-tree/1:167011c6d8b1044dfd45b2105814c6c9eaf5d5e28ef4c497dd1693ef14ef0e5a",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "tool-design-lessons",
@@ -117,9 +117,46 @@
           ],
           "license": "UPL-1.0",
           "resolved_commit": "f73b9471a341b7eb4713584c9a7558f6fd89d54e"
+        },
+        {
+          "content_hash": "sha256-tree/1:1183ea3c0b03dc7455e370d443c2760d1caf01fad0c87b1b71d4991d2f1bf798",
+          "files_count": 7,
+          "group": "org.vibevm.world",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "flow",
+          "name": "tool-design-lessons",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.world.tool-design-lessons.git",
+          "version": "1.0.16",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "boot_snippet": {
+            "source": "vibevm/vibespecs/boot/70-flow-tool-design-lessons.xml",
+            "category": "flow"
+          },
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "Design lessons for self-updating tools and package systems: pointer-flip activation, immutable instances, identity-is-source, vendor the bootstrap",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "tool-design",
+            "version-manager",
+            "installer",
+            "packaging",
+            "lessons"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "3027642e79913de7d032a3c9cff552b8dc13800c"
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }

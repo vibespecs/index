@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "vibevm-docs-ru",
   "packages": [
     {
       "group": "org.vibevm.core",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "vibevm-docs-ru",
       "versions": [
         {
           "content_hash": "sha256-tree/1:5608568a601c8fbe508e3cb8df91d586860a9cc9c970ce4431f77b1bb01aaf58",
           "files_count": 58,
           "group": "org.vibevm.core",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "doc",
           "name": "vibevm-docs-ru",
@@ -57,7 +57,7 @@
           "content_hash": "sha256-tree/1:f206c40210825cedbc5a05ee6c91695961424e014e9f29d85b070dae7dbff01d",
           "files_count": 58,
           "group": "org.vibevm.core",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "doc",
           "name": "vibevm-docs-ru",
@@ -98,9 +98,55 @@
             "package": "org.vibevm.core/vibevm-docs",
             "version": "^1.0"
           }
+        },
+        {
+          "content_hash": "sha256-tree/1:635efa414d165bb5b2bc1eaaf8a3f5f7dba0a49751153ec27b41c60ba549a682",
+          "files_count": 58,
+          "group": "org.vibevm.core",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "doc",
+          "name": "vibevm-docs-ru",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.core.vibevm-docs-ru.git",
+          "version": "1.0.16",
+          "abstract": "Что покрывает: что такое VibeVM и как он даёт агенту-кодеру нужный текст для чтения; установку vibe; создание проекта; пакеты, реестры, лок-файл и машинный store; установку, обновление, публикацию и работу без сети; навык vibevm для агента и работу через него; жизненный цикл от проверки до выкладки; полный справочник команд, манифеста, лок-файла и настроек; написание пакетов всех видов, включая документацию и её адаптации.\nДля кого: для тех, кто запускает vibe в своих проектах, для тех, кто пишет пакеты, и для агентов, которые читают за них.\nЧто считает известным: как пользоваться терминалом и текстовым редактором, что такое агент-кодер и что делает менеджер пакетов для языка программирования.\nЧего не покрывает: сами нормативные спецификации (руководство их цитирует, а не пересказывает), внутреннее устройство отдельных агентов и историю проектирования vibe.\n",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "1.0.0"
+          },
+          "description": "Руководство VibeVM по-русски: установить vibe, понять пакеты и стартовую полосу, работать с агентом, писать и публиковать пакеты.",
+          "documents": [
+            {
+              "package": "org.vibevm.core/vibevm",
+              "version": "^1.0"
+            }
+          ],
+          "i18n": {
+            "default": "ru"
+          },
+          "keywords": [
+            "документация",
+            "руководство",
+            "vibevm",
+            "пакеты",
+            "агенты",
+            "жизненный цикл"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "13690be7c7684302eb82ce8c6f3274b3a5b09836",
+          "title": "Руководство VibeVM",
+          "translates": {
+            "package": "org.vibevm.core/vibevm-docs",
+            "version": "^1.0"
+          }
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }

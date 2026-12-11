@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "delegation-first",
   "packages": [
     {
       "group": "org.vibevm.fractality",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "delegation-first",
       "versions": [
         {
           "content_hash": "sha256-tree/1:60b465e95a1e43bfb00ca4b0babb0cb5277c536d100df5eb3dc7fd2bfdcefbb1",
           "files_count": 5,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "delegation-first",
@@ -55,7 +55,7 @@
           "content_hash": "sha256-tree/1:55abfaf308a514d0d899e0d0cca7b38165fac69a5dc673f5397233f111b59b2f",
           "files_count": 5,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "delegation-first",
@@ -99,7 +99,7 @@
           "content_hash": "sha256-tree/1:42e65df33222a8a621da03ea1ac1f39548716991699c295dd6e05a8388ab0849",
           "files_count": 5,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "delegation-first",
@@ -138,9 +138,53 @@
             ]
           },
           "resolved_commit": "b55f108b7d3ea3f8525b752051427607648f6d3e"
+        },
+        {
+          "content_hash": "sha256-tree/1:8e95622e642cd318de73107e364a5af5bef69981fdd3a4c5a43d5329bdb7695b",
+          "files_count": 5,
+          "group": "org.vibevm.fractality",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "flow",
+          "name": "delegation-first",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.fractality.delegation-first.git",
+          "version": "1.0.16",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "boot_snippet": {
+            "source": "vibevm/vibespecs/boot/76-flow-delegation-first.xml",
+            "category": "flow"
+          },
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "The standing delegation directive for a boss–worker agent setup: delegate execution by default and reserve the expensive boss for judgment and review — the posture layer above the delegation-rules calculus",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "delegation",
+            "agents",
+            "orchestration",
+            "directive",
+            "policy"
+          ],
+          "license": "UPL-1.0",
+          "requires": {
+            "packages": [
+              "flow:org.vibevm.fractality/delegation-rules@^1.0.0",
+              "flow:org.vibevm.world/redbook@^1.0.16",
+              "stack:org.vibevm.ai-native/rust-ai-native@^1.0.16"
+            ]
+          },
+          "resolved_commit": "b2ade04080cff85a12864f6fa23ce6c6a2e3c957"
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }

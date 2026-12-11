@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "typescript-ai-native-mcp",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "typescript-ai-native-mcp",
       "versions": [
         {
           "content_hash": "sha256-tree/1:9f76f519d742cbf178bcde6a19d1639e89cd91f4c3bae6d9652bddad2b2013af",
           "files_count": 167,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "mcp",
           "name": "typescript-ai-native-mcp",
@@ -49,7 +49,7 @@
           "content_hash": "sha256-tree/1:d9cb4c058aa3ace0544ed91bda9f6e134a124cdaa9ffcf99c62a43869efa3557",
           "files_count": 170,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "mcp",
           "name": "typescript-ai-native-mcp",
@@ -87,7 +87,7 @@
           "content_hash": "sha256-tree/1:c5e56e1c934ddc2df571a2a53dce39ff0ecad9a6558e7fbe8a1922011e631095",
           "files_count": 170,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "mcp",
           "name": "typescript-ai-native-mcp",
@@ -120,9 +120,85 @@
             ]
           },
           "resolved_commit": "f24a14f294b9def0379e562764a853353b75d384"
+        },
+        {
+          "content_hash": "sha256-tree/1:18d5e0a0bbe220c53b0652a07621b3414940138c7a77fe642e364fe740290bd2",
+          "files_count": 171,
+          "group": "org.vibevm.ai-native",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "mcp",
+          "name": "typescript-ai-native-mcp",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.15",
+          "source_url": "https://github.com/vibespecs/org.vibevm.ai-native.typescript-ai-native-mcp.git",
+          "version": "1.0.15",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "The AI-Native TypeScript discipline over MCP: every typescript-ai-native command and the tcg type oracle as agent tools, served straight from the slot with no vibe in the runtime path",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "mcp",
+            "typescript",
+            "ai-native",
+            "discipline",
+            "agent"
+          ],
+          "license": "UPL-1.0",
+          "requires": {
+            "packages": [
+              "lang:org.vibevm.ai-native/typescript-ai-native-lang@=1.0.15"
+            ]
+          },
+          "resolved_commit": "8f544e75a84230eecb3f55010e1df0f5890f2000"
+        },
+        {
+          "content_hash": "sha256-tree/1:97ca6f1f00f471d97ba95a422dfecc88231361e955a57697004075ac4a2b3ffc",
+          "files_count": 171,
+          "group": "org.vibevm.ai-native",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "mcp",
+          "name": "typescript-ai-native-mcp",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.ai-native.typescript-ai-native-mcp.git",
+          "version": "1.0.16",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "The AI-Native TypeScript discipline over MCP: every typescript-ai-native command and the tcg type oracle as agent tools, served straight from the slot with no vibe in the runtime path",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "mcp",
+            "typescript",
+            "ai-native",
+            "discipline",
+            "agent"
+          ],
+          "license": "UPL-1.0",
+          "requires": {
+            "packages": [
+              "lang:org.vibevm.ai-native/typescript-ai-native-lang@=1.0.16"
+            ]
+          },
+          "resolved_commit": "d431df315473e91b5e5b6e911283840eacbbdb6e"
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }

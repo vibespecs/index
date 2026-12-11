@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "decision-records",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "decision-records",
       "versions": [
         {
           "content_hash": "sha256-tree/1:73a4013beb9920113723cb2fb7eed2737c91c39ba9d3015f6816283416c6a6fc",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "decision-records",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:c13fbbbe988a6b89fdb83217d8739cefb2767b7e96f0f6b04bcaa515df52be86",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "decision-records",
@@ -85,7 +85,7 @@
           "content_hash": "sha256-tree/1:5f3cc75f881eb2b7ab10165891eca68e3b9d0d722f9c92ed8a6e21b7160eba6c",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "decision-records",
@@ -117,9 +117,46 @@
           ],
           "license": "UPL-1.0",
           "resolved_commit": "23e560839da33552e14c408918bdc84e4877d8d0"
+        },
+        {
+          "content_hash": "sha256-tree/1:efd43cde5a713bfc4ce4ebedbbcea57f19413919b18c68f9f84793efd1cebc37",
+          "files_count": 7,
+          "group": "org.vibevm.world",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "flow",
+          "name": "decision-records",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.world.decision-records.git",
+          "version": "1.0.16",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "boot_snippet": {
+            "source": "vibevm/vibespecs/boot/25-flow-decision-records.xml",
+            "category": "flow"
+          },
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "Decisions, not facts: record why with data and a revisit trigger, at the spec anchor the decision governs",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "decisions",
+            "adr",
+            "rationale",
+            "spec-driven",
+            "memory"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "8cf78d185bb40b02e0a48e8ca0c51b0d8d17110b"
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }

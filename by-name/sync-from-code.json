@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "sync-from-code",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "sync-from-code",
       "versions": [
         {
           "content_hash": "sha256-tree/1:c068ab0517275cc6c7d11ce0e77e20c8dc9f038c6e6e4ae0832902b063ce0fc5",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "sync-from-code",
@@ -47,7 +47,7 @@
           "content_hash": "sha256-tree/1:c9dbc7ca61c68c2db1188bb57dee210cd8c06eda502173a8bea0d9c21a724bc7",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "sync-from-code",
@@ -83,7 +83,7 @@
           "content_hash": "sha256-tree/1:a0793069144558ce28d387eb438b7ad9d685f7279376c7dd07ff4d7757c05c1d",
           "files_count": 8,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "sync-from-code",
@@ -114,9 +114,45 @@
           ],
           "license": "UPL-1.0",
           "resolved_commit": "2a9c8dbea2a4ceeb7020ac5a53a93f8c9d9b844a"
+        },
+        {
+          "content_hash": "sha256-tree/1:a2ec499de511451df72d057a17f4d7a6f5a8db2eee2e0af60cf9155ff724ae7b",
+          "files_count": 8,
+          "group": "org.vibevm.world",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "flow",
+          "name": "sync-from-code",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.world.sync-from-code.git",
+          "version": "1.0.16",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "boot_snippet": {
+            "source": "vibevm/vibespecs/boot/20-flow-sync-from-code.xml",
+            "category": "flow"
+          },
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "Sync-from-Code protocol: reconcile specs with code when the code changed first",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "sync",
+            "reconciliation",
+            "spec-drift",
+            "discipline"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "be975b97ff496f83a4aaf1915777609efa99c0b7"
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }

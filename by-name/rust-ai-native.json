@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "rust-ai-native",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "rust-ai-native",
       "versions": [
         {
           "content_hash": "sha256-tree/1:e3a7b08775a375909f14ab1ecf02f5fc7e2f98f21b36b15dcd1d79a42d239b0b",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "stack",
           "name": "rust-ai-native",
@@ -50,7 +50,7 @@
           "content_hash": "sha256-tree/1:a3b14e460dd0691b3dfc62da8a7bb959744c67ba1769929b70559cbbb4d156d4",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "stack",
           "name": "rust-ai-native",
@@ -89,7 +89,7 @@
           "content_hash": "sha256-tree/1:93a4d22c6fe2ff80ca2ac6374bd577f2307c009db12e698eb8f6d1d62916ca81",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "stack",
           "name": "rust-ai-native",
@@ -123,9 +123,87 @@
             ]
           },
           "resolved_commit": "6de6c18e1c5cdfb8a247d0af0290b36b2db2e8b8"
+        },
+        {
+          "content_hash": "sha256-tree/1:89cab483ff83856674ff01e531d6f59c95721a685bed4fec7afc3df9253c1494",
+          "files_count": 3,
+          "group": "org.vibevm.ai-native",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "stack",
+          "name": "rust-ai-native",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.15",
+          "source_url": "https://github.com/vibespecs/org.vibevm.ai-native.rust-ai-native.git",
+          "version": "1.0.15",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "AI-Native Rust - the family aggregator: one install pulls the language stack (rust-ai-native-lang) and its MCP server (rust-ai-native-mcp), and transitively the flow foundation core-ai-native. Content-minimal by design (PROP-028): no code, no boot snippet, no policy - it only names the family members at one resolved version set.",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "rust",
+            "ai-native",
+            "discipline",
+            "stack",
+            "aggregator"
+          ],
+          "license": "UPL-1.0",
+          "requires": {
+            "packages": [
+              "lang:org.vibevm.ai-native/rust-ai-native-lang@=1.0.15",
+              "mcp:org.vibevm.ai-native/rust-ai-native-mcp@=1.0.15"
+            ]
+          },
+          "resolved_commit": "1fb1b8b17f4982f4f5e44f3ae73f1f4037f40af2"
+        },
+        {
+          "content_hash": "sha256-tree/1:6f76bc2b49c9ed9245cfce9a0db386e26253f7b4f17695af7a81d9c5f7c3b515",
+          "files_count": 3,
+          "group": "org.vibevm.ai-native",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "stack",
+          "name": "rust-ai-native",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.ai-native.rust-ai-native.git",
+          "version": "1.0.16",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "AI-Native Rust - the family aggregator: one install pulls the language stack (rust-ai-native-lang) and its MCP server (rust-ai-native-mcp), and transitively the flow foundation core-ai-native. Content-minimal by design (PROP-028): no code, no boot snippet, no policy - it only names the family members at one resolved version set.",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "rust",
+            "ai-native",
+            "discipline",
+            "stack",
+            "aggregator"
+          ],
+          "license": "UPL-1.0",
+          "requires": {
+            "packages": [
+              "lang:org.vibevm.ai-native/rust-ai-native-lang@=1.0.16",
+              "mcp:org.vibevm.ai-native/rust-ai-native-mcp@=1.0.16"
+            ]
+          },
+          "resolved_commit": "f4ee4f952bdff50edef128274711e05fbda9919a"
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }

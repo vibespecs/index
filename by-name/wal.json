@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "wal",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "wal",
       "versions": [
         {
           "content_hash": "sha256-tree/1:58eccc204df7e63e78e8d15f9416b6fd528e786b74d9e0e5e2fcb859716ea0d0",
           "files_count": 9,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "wal",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:3af963c06a91e46970dd42dc56fc50c3ddad201a875b5260da1621a2100ada55",
           "files_count": 9,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "wal",
@@ -85,7 +85,7 @@
           "content_hash": "sha256-tree/1:9ef6a061cbda5003c58a6a3f4f03e646eb7c8c268a6a9e8da468b5c1399ce015",
           "files_count": 9,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "wal",
@@ -117,9 +117,46 @@
           ],
           "license": "UPL-1.0",
           "resolved_commit": "2e9d9702cdf477b39c4ab136c5df0ff97870de5e"
+        },
+        {
+          "content_hash": "sha256-tree/1:b9990e2cfe1c6a0fd1b7967aa3b5d303331ab1fe572a43407c9553a08978fee3",
+          "files_count": 9,
+          "group": "org.vibevm.world",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "flow",
+          "name": "wal",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.world.wal.git",
+          "version": "1.0.16",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "boot_snippet": {
+            "source": "vibevm/vibespecs/boot/10-flow-wal.xml",
+            "category": "flow"
+          },
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "Write-Ahead Log discipline for human-AI development sessions: the checkpoint file, the cold-resume snapshot, and the session rituals around them",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "wal",
+            "memory",
+            "discipline",
+            "session-management",
+            "continuation"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "e105128eafe70ca37dbcf9548aeb18696508668b"
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }

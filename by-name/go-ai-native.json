@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "go-ai-native",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "go-ai-native",
       "versions": [
         {
           "content_hash": "sha256-tree/1:ca276e00a018a30c98c2f5d3bd5d472bbad5f4cee77d46c8d0b0f8f77fe0e35a",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "stack",
           "name": "go-ai-native",
@@ -51,7 +51,7 @@
           "content_hash": "sha256-tree/1:19fbf1bcbb13f94761e3eea4f81f5a3eebd88e29bec781a8dd9146786230928c",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "stack",
           "name": "go-ai-native",
@@ -91,7 +91,7 @@
           "content_hash": "sha256-tree/1:c78432e57400d6748f7c0a336188505cec28bb1400db224e8e7ba561227902c2",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "stack",
           "name": "go-ai-native",
@@ -126,9 +126,89 @@
             ]
           },
           "resolved_commit": "4055ef237427a340f33c40110cdf4ae7fd3acf92"
+        },
+        {
+          "content_hash": "sha256-tree/1:172d6091acc03c6e7ed980df7fb6cd81102c42c789c7ff424054ed3d71d0d02f",
+          "files_count": 3,
+          "group": "org.vibevm.ai-native",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "stack",
+          "name": "go-ai-native",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.15",
+          "source_url": "https://github.com/vibespecs/org.vibevm.ai-native.go-ai-native.git",
+          "version": "1.0.15",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "AI-Native Go - the family aggregator: one install pulls the language stack (go-ai-native-lang) and its MCP server (go-ai-native-mcp), and transitively the flow foundation core-ai-native. Content-minimal by design (PROP-028): no code, no boot snippet, no policy - it only names the family members at one resolved version set.",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "go",
+            "golang",
+            "ai-native",
+            "discipline",
+            "stack",
+            "aggregator"
+          ],
+          "license": "UPL-1.0",
+          "requires": {
+            "packages": [
+              "lang:org.vibevm.ai-native/go-ai-native-lang@=1.0.15",
+              "mcp:org.vibevm.ai-native/go-ai-native-mcp@=1.0.15"
+            ]
+          },
+          "resolved_commit": "e217c719906411d3c958ccdfaf341121f890e178"
+        },
+        {
+          "content_hash": "sha256-tree/1:9265d029e9ad1e16b902ab06c7bcb3eb1a6bbed19ab6c99111ccb55314241fa4",
+          "files_count": 3,
+          "group": "org.vibevm.ai-native",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "stack",
+          "name": "go-ai-native",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.ai-native.go-ai-native.git",
+          "version": "1.0.16",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "AI-Native Go - the family aggregator: one install pulls the language stack (go-ai-native-lang) and its MCP server (go-ai-native-mcp), and transitively the flow foundation core-ai-native. Content-minimal by design (PROP-028): no code, no boot snippet, no policy - it only names the family members at one resolved version set.",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "go",
+            "golang",
+            "ai-native",
+            "discipline",
+            "stack",
+            "aggregator"
+          ],
+          "license": "UPL-1.0",
+          "requires": {
+            "packages": [
+              "lang:org.vibevm.ai-native/go-ai-native-lang@=1.0.16",
+              "mcp:org.vibevm.ai-native/go-ai-native-mcp@=1.0.16"
+            ]
+          },
+          "resolved_commit": "594f41f89f55d087e2282c1e757644bec5f36a8e"
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "opencode",
   "packages": [
     {
       "group": "org.vibevm.opencode",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "opencode",
       "versions": [
         {
           "content_hash": "sha256-tree/1:94a372fbd005660ba7a47206f0d17d2248e3abaecce95f2b8222e28893529b0c",
           "files_count": 10,
           "group": "org.vibevm.opencode",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "opencode",
@@ -46,7 +46,7 @@
           "content_hash": "sha256-tree/1:1b5c931cb940919342176c13f662d81c91794aa3cf7a9ed107acde57a8a2ed98",
           "files_count": 19,
           "group": "org.vibevm.opencode",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "opencode",
@@ -81,7 +81,7 @@
           "content_hash": "sha256-tree/1:e06ef9ac22996ba7142608a29e383559a5cb3e9426872a393345f30bdaa9077d",
           "files_count": 19,
           "group": "org.vibevm.opencode",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "opencode",
@@ -116,7 +116,7 @@
           "content_hash": "sha256-tree/1:1d4b9b49bcd25d964cb470234695ed4d60a8e4465f9bd2f36f0cec22eec0b4e6",
           "files_count": 29,
           "group": "org.vibevm.opencode",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "opencode",
@@ -148,10 +148,45 @@
           "template": true
         },
         {
+          "content_hash": "sha256-tree/1:1645a1fc0dc2b073a241c9e48171e8d298c3bdbd6aed248bfafe4a2d1df786a8",
+          "files_count": 1,
+          "group": "org.vibevm.opencode",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "app",
+          "name": "opencode",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v0.0.5",
+          "source_url": "https://github.com/vibespecs/org.vibevm.opencode.opencode.git",
+          "version": "0.0.5",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "1.0.14"
+          },
+          "description": "OpenCode {version}, the official standalone upstream build — one self-contained binary — as a portable Vibe application putting opencode on PATH",
+          "homepage": "https://github.com/anomalyco/opencode",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "opencode",
+            "agent",
+            "coding-agent",
+            "cli",
+            "application"
+          ],
+          "license": "MIT",
+          "resolved_commit": "a4259abda988a7dd44d7a1569cbc7969ec330676",
+          "template": true
+        },
+        {
           "content_hash": "sha256-tree/1:10e2f244918c5c6d362cadac766ee2baa6d2b2dd1e489a4674a7746637af4d94",
           "files_count": 19,
           "group": "org.vibevm.opencode",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "opencode",
@@ -185,7 +220,7 @@
           "content_hash": "sha256-tree/1:e412179d7fc253ee529cd5521a833e30151da01601bac95326c4bf2aa911f162",
           "files_count": 29,
           "group": "org.vibevm.opencode",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "opencode",
@@ -214,9 +249,42 @@
           ],
           "license": "MIT",
           "resolved_commit": "41002ed0933f37d998ec4fb86b033dee0da76a2c"
+        },
+        {
+          "content_hash": "sha256-tree/1:0e8223e186153078eb102ac0959f85602cde634d9f673cefec44fbbf8b756444",
+          "files_count": 1,
+          "group": "org.vibevm.opencode",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "app",
+          "name": "opencode",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v2.4.3",
+          "source_url": "https://github.com/vibespecs/org.vibevm.opencode.opencode.git",
+          "version": "2.4.3",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "1.0.13"
+          },
+          "description": "OpenCode 2.4.3, the official standalone upstream build — one self-contained binary — as a portable Vibe application putting opencode on PATH",
+          "homepage": "https://github.com/anomalyco/opencode",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "opencode",
+            "development",
+            "cli",
+            "application"
+          ],
+          "license": "MIT",
+          "resolved_commit": "9edc6453db7f45a1fbdcf0419e6096b34f047341"
         }
       ],
-      "latest_stable": "2.4.2"
+      "latest_stable": "2.4.3"
     }
   ],
   "alias": {

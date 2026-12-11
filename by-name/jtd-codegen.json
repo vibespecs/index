@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-11T09:03:25.186006884Z",
+  "indexed_at": "2026-12-11T10:32:05.448912862Z",
   "name": "jtd-codegen",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-12-11T09:03:25.186006884Z",
+      "indexed_at": "2026-12-11T10:32:05.448912862Z",
       "name": "jtd-codegen",
       "versions": [
         {
           "content_hash": "sha256-tree/1:01cd9761bfbdd58aa5ba2008e438d191ada22ae4455bc6a60dba5230707d9c27",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "tool",
           "name": "jtd-codegen",
@@ -44,7 +44,7 @@
           "content_hash": "sha256-tree/1:48ab5e26fb0953d53a22f0fd5973870a432d668162c42886e7377d50b9ae6624",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "tool",
           "name": "jtd-codegen",
@@ -77,7 +77,7 @@
           "content_hash": "sha256-tree/1:faf8152e4f2b83f21d0199b5f6b787337f86a33c6beca27aadcdbff431791812",
           "files_count": 3,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
           "indexed_by": "vibe-index 1.0.16",
           "kind": "tool",
           "name": "jtd-codegen",
@@ -105,9 +105,42 @@
           ],
           "license": "UPL-1.0",
           "resolved_commit": "49b91ebae4a5fd0a25514bcbf39b1c107a2205c1"
+        },
+        {
+          "content_hash": "sha256-tree/1:67531dddcf5e993aea7b89191d901f4606aebd38a1198c7b0b2ba27246338a3a",
+          "files_count": 3,
+          "group": "org.vibevm.ai-native",
+          "indexed_at": "2026-12-11T10:32:05.448912862Z",
+          "indexed_by": "vibe-index 1.0.16",
+          "kind": "tool",
+          "name": "jtd-codegen",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.0.16",
+          "source_url": "https://github.com/vibespecs/org.vibevm.ai-native.jtd-codegen.git",
+          "version": "1.0.16",
+          "authors": [
+            "Oleg Chirukhin"
+          ],
+          "compatibility": {
+            "min_vibe_version": "0.1.0"
+          },
+          "description": "Provisioning recipe for the vendored jtd-codegen binary - the JSON Type Definition (RFC 8927) code generator wire contracts regenerate through: pins the upstream version and gives per-platform install commands into a project-local tools/jtd-codegen/, keeping the binary itself out of git",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "jtd",
+            "codegen",
+            "wire",
+            "toolchain",
+            "vendoring"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "78d4fb9dda73afddaca26255fdfe682866732bb1"
         }
       ],
-      "latest_stable": "1.0.13"
+      "latest_stable": "1.0.16"
     }
   ]
 }
