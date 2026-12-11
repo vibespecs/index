@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "multi-user-planning",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "multi-user-planning",
       "versions": [
         {
           "content_hash": "sha256-tree/1:99396aea6688cb39b509751cb1c12d379f28bcf986af6e4022ac52574d559a15",
           "files_count": 33,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "multi-user-planning",
@@ -53,7 +53,7 @@
           "content_hash": "sha256-tree/1:b896384e12623ee17a5e09697e8735f90184cae2052e0b0f1b5e9245da97407d",
           "files_count": 47,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "multi-user-planning",
@@ -96,7 +96,7 @@
           "content_hash": "sha256-tree/1:ae0f0bd021cf16d573cbd7ff09195fd2d25faa69129bb5f5684b2f49b15cd0a5",
           "files_count": 47,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "multi-user-planning",

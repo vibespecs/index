@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "openspec-cli",
   "packages": [
     {
       "group": "org.vibevm.sdd",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "openspec-cli",
       "versions": [
         {
           "content_hash": "sha256-tree/1:077601d93451fd3163abaab8d2065df0d1213e4c78c3d26868cc69a55f3036a8",
           "files_count": 4,
           "group": "org.vibevm.sdd",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "app",
           "name": "openspec-cli",

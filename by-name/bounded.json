@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "bounded",
   "packages": [
     {
       "group": "org.vibevm.sdd",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "bounded",
       "versions": [
         {
           "content_hash": "sha256-tree/1:b485cf2b9d5dce313ee8c9e0a75d8c33fe089e81f07f1293b669f11bef0f20ea",
           "files_count": 16,
           "group": "org.vibevm.sdd",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "bounded",

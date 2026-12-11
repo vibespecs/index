@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "typescript-ai-native-mcp",
   "packages": [
     {
       "group": "org.vibevm.ai-native",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "typescript-ai-native-mcp",
       "versions": [
         {
           "content_hash": "sha256-tree/1:9f76f519d742cbf178bcde6a19d1639e89cd91f4c3bae6d9652bddad2b2013af",
           "files_count": 167,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "mcp",
           "name": "typescript-ai-native-mcp",
@@ -49,7 +49,7 @@
           "content_hash": "sha256-tree/1:d9cb4c058aa3ace0544ed91bda9f6e134a124cdaa9ffcf99c62a43869efa3557",
           "files_count": 170,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "mcp",
           "name": "typescript-ai-native-mcp",
@@ -87,7 +87,7 @@
           "content_hash": "sha256-tree/1:c5e56e1c934ddc2df571a2a53dce39ff0ecad9a6558e7fbe8a1922011e631095",
           "files_count": 170,
           "group": "org.vibevm.ai-native",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "mcp",
           "name": "typescript-ai-native-mcp",

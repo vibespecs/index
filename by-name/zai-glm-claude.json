@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "zai-glm-claude",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "zai-glm-claude",
       "versions": [
         {
           "content_hash": "sha256-tree/1:9bd0789895b540a4265bf90f951bdf297d896199a0270eeb97aaa917be100963",
           "files_count": 15,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "tool",
           "name": "zai-glm-claude",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:3ace67105504aac1fe37b9d79ad68772988ddf055dab1986ea6d533a1b6854ba",
           "files_count": 15,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "tool",
           "name": "zai-glm-claude",
@@ -85,7 +85,7 @@
           "content_hash": "sha256-tree/1:f49f780a27f6ba12f6a51f1d2834ec846a67c8fe3ec045c4c55495fde614a2fd",
           "files_count": 15,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "tool",
           "name": "zai-glm-claude",

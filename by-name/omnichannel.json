@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "omnichannel",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "omnichannel",
       "versions": [
         {
           "content_hash": "sha256-tree/1:a6554fa5f09619a13c04be29e81f4d610a123f454dc4f01479f49c8b0a2b83f4",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "omnichannel",
@@ -49,7 +49,7 @@
           "content_hash": "sha256-tree/1:4f77ebb7c71b064ea88598ec20800cba33a019e726a5b14f5cf736efd9cc2a4e",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "omnichannel",
@@ -87,7 +87,7 @@
           "content_hash": "sha256-tree/1:53745609f2ee7545a7b0c5912290c4a0ff224317feb71a055b54114d6dacec67",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "omnichannel",

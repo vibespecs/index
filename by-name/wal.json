@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "wal",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "wal",
       "versions": [
         {
           "content_hash": "sha256-tree/1:58eccc204df7e63e78e8d15f9416b6fd528e786b74d9e0e5e2fcb859716ea0d0",
           "files_count": 9,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "wal",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:3af963c06a91e46970dd42dc56fc50c3ddad201a875b5260da1621a2100ada55",
           "files_count": 9,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "wal",
@@ -85,7 +85,7 @@
           "content_hash": "sha256-tree/1:9ef6a061cbda5003c58a6a3f4f03e646eb7c8c268a6a9e8da468b5c1399ce015",
           "files_count": 9,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "wal",

@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "vibevm-docs",
   "packages": [
     {
       "group": "org.vibevm.core",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "vibevm-docs",
       "versions": [
         {
           "content_hash": "sha256-tree/1:ef88d477a5baa66459dd7767c423a5b77189ec4d41ea0f8e80f496bfe15fb2f1",
           "files_count": 306,
           "group": "org.vibevm.core",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "doc",
           "name": "vibevm-docs",
@@ -53,7 +53,7 @@
           "content_hash": "sha256-tree/1:0a79239a3b5c71ea643a806ba5fccc4cb5a3ff6a353456a5329cfe69d3b07d2b",
           "files_count": 306,
           "group": "org.vibevm.core",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "doc",
           "name": "vibevm-docs",

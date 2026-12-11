@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "fractality",
   "packages": [
     {
       "group": "org.vibevm.fractality",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "fractality",
       "versions": [
         {
           "content_hash": "sha256-tree/1:94e19a3dc5d1b693ff43002f975961f786229dc3fb6ed3bf2afd76aeb0e1370c",
           "files_count": 807,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "tool",
           "name": "fractality",
@@ -56,7 +56,7 @@
           "content_hash": "sha256-tree/1:ed21f4306f0f7b81dd6e37f4f68b5da7854fd707f050df8d3e254b9344e6452a",
           "files_count": 1465,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "tool",
           "name": "fractality",
@@ -102,7 +102,7 @@
           "content_hash": "sha256-tree/1:a023203cb8eea3629166ad21d0215de9cfcf63395e0e2403ca77c407f83e76fa",
           "files_count": 193,
           "group": "org.vibevm.fractality",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "tool",
           "name": "fractality",

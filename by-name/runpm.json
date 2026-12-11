@@ -1,0 +1,53 @@
+{
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
+  "name": "runpm",
+  "packages": [
+    {
+      "group": "org.vibevm.runpm",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
+      "name": "runpm",
+      "versions": [
+        {
+          "content_hash": "sha256-tree/1:5bdb5ccdc342887a20a7d4539b43112b12accaca069d144443bb5edca2b81116",
+          "files_count": 4,
+          "group": "org.vibevm.runpm",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
+          "indexed_by": "vibe-index 1.0.15",
+          "kind": "app",
+          "name": "runpm",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v12.29.0",
+          "source_url": "https://github.com/vibespecs/org.vibevm.runpm.runpm.git",
+          "version": "12.29.0",
+          "authors": [
+            "Oleg Chirukhin <oleg@vibevm.org>"
+          ],
+          "compatibility": {
+            "min_vibe_version": "1.0.13"
+          },
+          "description": "runpm 12.29.0 — ideology-safe, improved fork of pnpm (pure MIT) with native runpm runner and drop-in pnpm shims, downloadable from GitVerse or GitHub",
+          "homepage": "https://github.com/vibevm/runpm",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "runpm",
+            "pnpm",
+            "package-manager",
+            "node",
+            "cli",
+            "application"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "36aefee967ae6000e86e3a1152a7d6ebd8a0a0e9"
+        }
+      ],
+      "latest_stable": "12.29.0"
+    }
+  ],
+  "alias": {
+    "group": "org.vibevm.runpm",
+    "name": "runpm"
+  }
+}

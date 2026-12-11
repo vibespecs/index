@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "addressable-specs",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "addressable-specs",
       "versions": [
         {
           "content_hash": "sha256-tree/1:1b30f067bd49a71f8f6d42005deba94f87c610e158cb84c8126ed3c54cf709b8",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "addressable-specs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:6ead5678640314706718ca0c264d498e21b45fde7882693763d6186062875928",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "addressable-specs",
@@ -85,7 +85,7 @@
           "content_hash": "sha256-tree/1:8c8276ee6f7fe67ee18221726d69c1f5b7c634bd687641cee2559c15dd31f3f2",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "addressable-specs",

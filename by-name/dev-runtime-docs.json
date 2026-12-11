@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "dev-runtime-docs",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "dev-runtime-docs",
       "versions": [
         {
           "content_hash": "sha256-tree/1:c006b2a93b717fb71459dde404b08ce33d092e9514f4e27a2f350f21d78dad9d",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "dev-runtime-docs",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:2cc36bf0f3e862f13109e55637e5955ccb18c86e85c23383b965166c8d3e9a32",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "dev-runtime-docs",
@@ -85,7 +85,7 @@
           "content_hash": "sha256-tree/1:46af2830278bed1e819ad605b461c05e28eb1b347112fcc2e271d955b19c12d5",
           "files_count": 5,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "dev-runtime-docs",

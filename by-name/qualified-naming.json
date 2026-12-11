@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "qualified-naming",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "qualified-naming",
       "versions": [
         {
           "content_hash": "sha256-tree/1:0553a9f7253b3c8f2d0ef8eefeb5cfd0fd09a96db5d36b15f13701a0a878ec55",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "qualified-naming",
@@ -48,7 +48,7 @@
           "content_hash": "sha256-tree/1:cc7c41d0610383931d9e239b2e34133a4878b5eab6984390a54f9da381c55ed6",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "qualified-naming",
@@ -85,7 +85,7 @@
           "content_hash": "sha256-tree/1:9de5ccf6ddf9794d5fea0ddc11eaedebf6289ce253861ce450ebbdaa62f09221",
           "files_count": 7,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "qualified-naming",

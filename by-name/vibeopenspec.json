@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "vibeopenspec",
   "packages": [
     {
       "group": "org.vibevm.sdd",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "vibeopenspec",
       "versions": [
         {
           "content_hash": "sha256-tree/1:199d80f759fc502a0b705b2d91efba13f53ea7e8a4dc0a2759e48e5fd2c102da",
           "files_count": 31,
           "group": "org.vibevm.sdd",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "flow",
           "name": "vibeopenspec",

@@ -1,0 +1,9 @@
+{
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
+  "name": "pnpm",
+  "packages": [],
+  "alias": {
+    "group": "org.vibevm.runpm",
+    "name": "runpm"
+  }
+}

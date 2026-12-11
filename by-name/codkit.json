@@ -1,17 +1,17 @@
 {
-  "indexed_at": "2026-12-07T20:43:06.411206372Z",
+  "indexed_at": "2026-12-11T02:48:00.009379377Z",
   "name": "codkit",
   "packages": [
     {
       "group": "org.vibevm.codkit",
-      "indexed_at": "2026-12-07T20:43:06.411206372Z",
+      "indexed_at": "2026-12-11T02:48:00.009379377Z",
       "name": "codkit",
       "versions": [
         {
           "content_hash": "sha256-tree/1:adf7af2dd42d9c2bde1934cbc3a3db7cf485f81ffaf440b285eed98b84b64d58",
           "files_count": 10,
           "group": "org.vibevm.codkit",
-          "indexed_at": "2026-12-07T20:43:06.411206372Z",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
           "indexed_by": "vibe-index 1.0.15",
           "kind": "app",
           "name": "codkit",
@@ -40,9 +40,43 @@
           ],
           "license": "UPL-1.0",
           "resolved_commit": "70ee8fbd34ffc7a32446b27b6af087de4744d4a0"
+        },
+        {
+          "content_hash": "sha256-tree/1:274fcf23ecf76d07d27cf33c2ff580bee7ac0dcdff87866a18124a46d30e34b0",
+          "files_count": 4,
+          "group": "org.vibevm.codkit",
+          "indexed_at": "2026-12-11T02:48:00.009379377Z",
+          "indexed_by": "vibe-index 1.0.15",
+          "kind": "app",
+          "name": "codkit",
+          "registry": "vibespecs",
+          "schema_version": 1,
+          "source_ref": "v1.2.0",
+          "source_url": "https://github.com/vibespecs/org.vibevm.codkit.codkit.git",
+          "version": "1.2.0",
+          "authors": [
+            "Oleg Chirukhin <oleg@vibevm.org>"
+          ],
+          "compatibility": {
+            "min_vibe_version": "1.0.13"
+          },
+          "description": "Codkit 1.2.0 — minimal-intervention fork and patch-set toolchain (offline bundle with all project types), downloadable from GitVerse or GitHub",
+          "homepage": "https://github.com/vibevm/codkit",
+          "i18n": {
+            "default": "en"
+          },
+          "keywords": [
+            "codkit",
+            "patchset",
+            "fork",
+            "cli",
+            "application"
+          ],
+          "license": "UPL-1.0",
+          "resolved_commit": "589a959103466fdf8cf28e9b1a469ddd33d9ff20"
         }
       ],
-      "latest_stable": "1.0.0"
+      "latest_stable": "1.2.0"
     }
   ],
   "alias": {
