@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-12-11T02:48:00.009379377Z",
+  "indexed_at": "2026-12-11T09:03:25.186006884Z",
   "name": "pxnode",
   "packages": [
     {
       "group": "org.vibevm.pxworld",
-      "indexed_at": "2026-12-11T02:48:00.009379377Z",
+      "indexed_at": "2026-12-11T09:03:25.186006884Z",
       "name": "pxnode",
       "versions": [
         {
           "content_hash": "sha256-tree/1:c74690551ba418f0fe9373b8c13cb79b8f3a0e6a4fb8153712f049e5f6aaff69",
           "files_count": 11,
           "group": "org.vibevm.pxworld",
-          "indexed_at": "2026-12-11T02:48:00.009379377Z",
-          "indexed_by": "vibe-index 1.0.15",
+          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "pxnode",
           "registry": "vibespecs",

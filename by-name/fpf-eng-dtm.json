@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-12-11T02:48:00.009379377Z",
+  "indexed_at": "2026-12-11T09:03:25.186006884Z",
   "name": "fpf-eng-dtm",
   "packages": [
     {
       "group": "ai.lev",
-      "indexed_at": "2026-12-11T02:48:00.009379377Z",
+      "indexed_at": "2026-12-11T09:03:25.186006884Z",
       "name": "fpf-eng-dtm",
       "versions": [
         {
           "content_hash": "sha256-tree/1:bd4c5f4baf7040df7c89589b1b7b9b0439b459956a377b163464b1796a8915ef",
           "files_count": 33,
           "group": "ai.lev",
-          "indexed_at": "2026-12-11T02:48:00.009379377Z",
-          "indexed_by": "vibe-index 1.0.15",
+          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "fpf-eng-dtm",
           "registry": "vibespecs",

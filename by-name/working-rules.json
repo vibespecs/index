@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-12-11T02:48:00.009379377Z",
+  "indexed_at": "2026-12-11T09:03:25.186006884Z",
   "name": "working-rules",
   "packages": [
     {
       "group": "org.vibevm.world",
-      "indexed_at": "2026-12-11T02:48:00.009379377Z",
+      "indexed_at": "2026-12-11T09:03:25.186006884Z",
       "name": "working-rules",
       "versions": [
         {
           "content_hash": "sha256-tree/1:0ea8089a1f1751a0bece272c2dbfe8acc6a7319d38a638766fcc7371f23f4bc1",
           "files_count": 14,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T02:48:00.009379377Z",
-          "indexed_by": "vibe-index 1.0.15",
+          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "working-rules",
           "registry": "vibespecs",
@@ -49,8 +49,8 @@
           "content_hash": "sha256-tree/1:ed8964841b66c437322bd1bef33d11f590503559232333813bb67f7aa0d55ae6",
           "files_count": 14,
           "group": "org.vibevm.world",
-          "indexed_at": "2026-12-11T02:48:00.009379377Z",
-          "indexed_by": "vibe-index 1.0.15",
+          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "working-rules",
           "registry": "vibespecs",

@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-12-11T02:48:00.009379377Z",
+  "indexed_at": "2026-12-11T09:03:25.186006884Z",
   "name": "quickplan",
   "packages": [
     {
       "group": "org.vibevm.sdd",
-      "indexed_at": "2026-12-11T02:48:00.009379377Z",
+      "indexed_at": "2026-12-11T09:03:25.186006884Z",
       "name": "quickplan",
       "versions": [
         {
           "content_hash": "sha256-tree/1:30e9b66797038297be7a1df662d3c6fb29ec43f833cd2dc2812e08952248ce13",
           "files_count": 52,
           "group": "org.vibevm.sdd",
-          "indexed_at": "2026-12-11T02:48:00.009379377Z",
-          "indexed_by": "vibe-index 1.0.15",
+          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_by": "vibe-index 1.0.16",
           "kind": "flow",
           "name": "quickplan",
           "registry": "vibespecs",

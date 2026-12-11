@@ -1,18 +1,18 @@
 {
-  "indexed_at": "2026-12-11T02:48:00.009379377Z",
+  "indexed_at": "2026-12-11T09:03:25.186006884Z",
   "name": "web",
   "packages": [
     {
       "group": "org.vibevm.doc",
-      "indexed_at": "2026-12-11T02:48:00.009379377Z",
+      "indexed_at": "2026-12-11T09:03:25.186006884Z",
       "name": "web",
       "versions": [
         {
           "content_hash": "sha256-tree/1:ded5d8f0f44bcd9c41b110bbec83a57d8d46e973195fda941f2df14d0da9bb66",
           "files_count": 389,
           "group": "org.vibevm.doc",
-          "indexed_at": "2026-12-11T02:48:00.009379377Z",
-          "indexed_by": "vibe-index 1.0.15",
+          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "web",
           "registry": "vibespecs",
@@ -51,8 +51,8 @@
           "content_hash": "sha256-tree/1:9fe2c5a1883a924810e3ce531ad0766b860a9fdd4dccc3211bf5cd173c5fb25d",
           "files_count": 389,
           "group": "org.vibevm.doc",
-          "indexed_at": "2026-12-11T02:48:00.009379377Z",
-          "indexed_by": "vibe-index 1.0.15",
+          "indexed_at": "2026-12-11T09:03:25.186006884Z",
+          "indexed_by": "vibe-index 1.0.16",
           "kind": "app",
           "name": "web",
           "registry": "vibespecs",
